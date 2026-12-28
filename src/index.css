@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-uacp-bg: #06080b;
+  --color-uacp-surface: #0b0f14;
+  --color-uacp-elevated: #0f151d;
+  --color-uacp-border: rgba(255, 255, 255, 0.08);
+  --color-uacp-cyan: #06b6d4;
+  --color-uacp-emerald: #10b981;
+  --color-uacp-amber: #f59e0b;
+  --color-uacp-crimson: #ef4444;
+  --color-uacp-text: #e6edf3;
+  --color-uacp-muted: #7d8590;
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-[var(--color-uacp-bg)] text-[var(--color-uacp-text)] font-sans antialiased;
+    color-scheme: dark;
+  }
+}
+
+.noc-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.noc-surface {
+  background-color: var(--color-uacp-surface);
+  border: 1px solid var(--color-uacp-border);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

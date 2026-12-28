@@ -1,0 +1,15 @@
+{
+  "timestamp": 1789904089.4097846,
+  "direction_1": {
+    "direction": "Direction_1_Earth_To_Mars",
+    "c_init": 104,
+    "c_legit": 106,
+    "c_final": 106,
+    "delta_c_stale": 0,
+    "status": "PASSED"
+  },
+  "direction_2": {
+    "status": "SKIPPED_WAITING_EARTH_BRINGUP"
+  },
+  "verdict": "PROVEN_UNDER_TESTED_CONDITIONS"
+}

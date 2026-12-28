@@ -1,0 +1,15 @@
+{
+  "benchmark": "VLINK UNIVERSAL INGRESS & CONSEQUENCE TRANSDUCER WIRE PROOF",
+  "port": 8055,
+  "total_transduced_requests": 500,
+  "wire_throughput_ops_sec": 299.3,
+  "mean_wire_latency_ms": 45.48,
+  "replay_attacks_blocked": 500,
+  "capability_violations_blocked": 2,
+  "stale_epoch_resurrections_blocked": 1,
+  "physical_ledger_commits": 500,
+  "sequence_range": "1..500",
+  "falsification_verdict": "VERIFIED_E4_WIRE_ENFORCED",
+  "evidence_grade": "E4",
+  "final_pcr_head": "b725c3935bc27f631e159b1b0556dba9c28755b6d5b3618c1683fe48160b69bf"
+}

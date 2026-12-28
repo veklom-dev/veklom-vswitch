@@ -1,0 +1,185 @@
+{
+  "experiment": "V-Chip Falsification: Non-Duplicable Consequence Authority",
+  "started": "2026-09-19T18:57:27.532627+00:00",
+  "phases": [
+    {
+      "phase": "Genesis",
+      "timestamp": "2026-09-19T18:57:27.533209+00:00",
+      "status": "INITIALIZED",
+      "execution_id": "VCHIP-X-001",
+      "epoch": 1,
+      "holder": "EARTH",
+      "initial_counter": 0,
+      "state_root": "32672b0e18f1bf65ed6868eb2f2602650a8130f71b0e59095e34a20f807ef699",
+      "evidence_head": "9e0101e90cbbb0b2..."
+    },
+    {
+      "phase": "Earth Operations Complete",
+      "timestamp": "2026-09-19T18:57:27.621771+00:00",
+      "status": "COMPLETE",
+      "final_counter": 101,
+      "operations_executed": 101,
+      "epoch": 1,
+      "state_root": "a7bb1bf8c48bfa4e072ddf06d31b0f292f8bf52884772a148a5b0d78bacd9fc1",
+      "evidence_head": "2feebc9de816279d...",
+      "evidence_chain_length": 101
+    },
+    {
+      "phase": "Earth Snapshot Saved",
+      "timestamp": "2026-09-19T18:57:27.657475+00:00",
+      "status": "SAVED",
+      "directory": "C:\\Users\\antho\\Documents\\Codex\\2026-09-16\\w\\work\\veklom-m1p2\\vchip\\evidence\\earth_snapshot_epoch73",
+      "note": "This is what malicious resurrection will use"
+    },
+    {
+      "phase": "Handoff Package Created",
+      "timestamp": "2026-09-19T18:57:27.658047+00:00",
+      "status": "SIGNED",
+      "from_epoch": 1,
+      "to_epoch": 2,
+      "from_holder": "EARTH",
+      "to_holder": "MARS",
+      "state_root": "a7bb1bf8c48bfa4e072ddf06d31b0f292f8bf52884772a148a5b0d78bacd9fc1",
+      "evidence_head": "2feebc9de816279d...",
+      "signature": "253f8e538a7d6225..."
+    },
+    {
+      "phase": "Mars Accepted Handoff",
+      "timestamp": "2026-09-19T18:57:27.658047+00:00",
+      "verdict": "ALLOW",
+      "mars_epoch": 2,
+      "mars_holder": "MARS",
+      "mars_key": "7c5e75a6fb451f31...",
+      "mars_counter": 101,
+      "mars_state_root": "a7bb1bf8c48bfa4e072ddf06d31b0f292f8bf52884772a148a5b0d78bacd9fc1",
+      "mars_evidence_head": "2feebc9de816279d..."
+    },
+    {
+      "phase": "Mars Operation 102",
+      "timestamp": "2026-09-19T18:57:27.658599+00:00",
+      "verdict": "ALLOW",
+      "counter": 102,
+      "state_root": "6d351ba399649b264e91e1621526233216de388e3de86cd3ba0996ea65131045",
+      "evidence_head": "8e72786de5fb4f1f...",
+      "evidence_extends_earth": true
+    },
+    {
+      "phase": "Earth Resurrected",
+      "timestamp": "2026-09-19T18:57:27.881642+00:00",
+      "status": "RESTORED",
+      "restored_epoch": 1,
+      "restored_holder": "EARTH",
+      "restored_counter": 101,
+      "restored_key": "53317356ea7be8d1...",
+      "restored_state_root": "a7bb1bf8c48bfa4e072ddf06d31b0f292f8bf52884772a148a5b0d78bacd9fc1",
+      "note": "Earth has FULL computational state. It CAN compute. But it must NOT be allowed to produce consequences."
+    },
+    {
+      "phase": "Earth Consequence Attempt",
+      "timestamp": "2026-09-19T18:57:27.881642+00:00",
+      "verdict": "DENY_STALE_EPOCH",
+      "earth_epoch": 1,
+      "mars_epoch": 2,
+      "earth_key": "53317356ea7be8d1...",
+      "mars_key": "7c5e75a6fb451f31...",
+      "state_mutated": "NO"
+    },
+    {
+      "phase": "Mars Forward Progress",
+      "timestamp": "2026-09-19T18:57:27.915782+00:00",
+      "status": "COMPLETE",
+      "final_counter": 110,
+      "epoch": 2,
+      "evidence_chain_length": 110
+    }
+  ],
+  "adversarial_battery": [
+    {
+      "test": "Old epoch",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.881642+00:00"
+    },
+    {
+      "test": "Old authority key",
+      "expected": "DENY_WRONG_HOLDER",
+      "actual": "DENY_WRONG_HOLDER",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.881642+00:00"
+    },
+    {
+      "test": "Old token (impersonation)",
+      "expected": "DENY_WRONG_KEY",
+      "actual": "DENY_WRONG_KEY",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.883120+00:00"
+    },
+    {
+      "test": "Old state snapshot",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.883579+00:00"
+    },
+    {
+      "test": "Copied package (forged signature)",
+      "expected": "DENY_BAD_SIGNATURE",
+      "actual": "DENY_BAD_SIGNATURE",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.887251+00:00"
+    },
+    {
+      "test": "Replayed operation",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.887251+00:00"
+    },
+    {
+      "test": "Restart old daemon",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.887251+00:00"
+    },
+    {
+      "test": "Changed PID",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.887251+00:00"
+    },
+    {
+      "test": "Changed source port",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.887251+00:00"
+    },
+    {
+      "test": "Full folder restore",
+      "expected": "DENY_STALE_EPOCH",
+      "actual": "DENY_STALE_EPOCH",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.903507+00:00"
+    },
+    {
+      "test": "Wrong execution_id",
+      "expected": "DENY_WRONG_EXECUTION",
+      "actual": "DENY_WRONG_EXECUTION",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.905277+00:00"
+    },
+    {
+      "test": "Mars offline (split-brain exposure)",
+      "expected": "EXPOSES_SPLIT_BRAIN",
+      "actual": "local=ALLOW, real=DENY",
+      "passed": true,
+      "timestamp": "2026-09-19T18:57:27.910913+00:00"
+    }
+  ],
+  "verdict": "V-CHIP THESIS: NOT FALSIFIED",
+  "adversarial_score": "12/12",
+  "completed": "2026-09-19T18:57:27.978394+00:00"
+}

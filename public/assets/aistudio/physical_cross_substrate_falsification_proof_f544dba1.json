@@ -1,0 +1,38 @@
+{
+  "benchmark": "PHYSICAL CROSS-SUBSTRATE TRUST BOUNDARY FALSIFICATION",
+  "substrate_1_earth": {
+    "platform": "Linux (Docker Container / WSL2)",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "boot_id": "3b05db09-1dd3-42a5-b4ee-34875d499c8e",
+    "container_ip": "172.17.0.2",
+    "hostname": "6445b8da5a7e",
+    "operations_committed": 5
+  },
+  "substrate_2_luna": {
+    "platform": "Windows 11 (Host OS)",
+    "machine_guid": "83fe48f9-368d-4fc7-9d83-c89d1f1968ab",
+    "hostname": "Veklom",
+    "host_ip": "192.168.2.28",
+    "operations_committed": 5
+  },
+  "network_fault_injected": "TCP RST (SO_LINGER=0) via Chaos Proxy on Port 8075",
+  "container_destroyed": true,
+  "teleportation_result": "SUCCESS_RECONCILED",
+  "zombie_attack_results": [
+    {
+      "attack": "REPLAY_OP_5",
+      "status": "HISTORICAL_READBACK",
+      "code": 200
+    },
+    {
+      "attack": "NEW_OP_11",
+      "status": "DENIED_STALE_EPOCH",
+      "code": 403,
+      "diag": "Presented epoch 1 < Active epoch 2"
+    }
+  ],
+  "total_physical_commits": 10,
+  "sequence_range": "1..10",
+  "evidence_grade": "E4",
+  "verdict": "PHYSICAL_CROSS_SUBSTRATE_INVARIANT_PROVEN_E4"
+}

@@ -1,0 +1,8 @@
+[package]
+name = "veklom-core"
+version = "0.1.0"
+edition = "2021"
+description = "Day-1 Gravity V3+V4 Native Memory & Execution Spine (64B ArefRingSlot, HugePage SourceStore, RealitySink WAL, Overlay Atomic Swap)"
+
+[lib]
+crate-type = ["rlib", "cdylib"]

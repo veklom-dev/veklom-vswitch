@@ -1,0 +1,21 @@
+{
+  "suite": "V-Chip Phase 3 High-Concurrency Saturation",
+  "timestamp": 1789921342.9964814,
+  "date_iso": "2026-09-20 16:22:22 UTC",
+  "concurrency_workers": 32,
+  "total_operations": 12000,
+  "committed_consequences": 12000,
+  "sustained_throughput_ops_sec": 1506.0811225810062,
+  "elapsed_seconds": 7.967698299966287,
+  "latency_percentiles_us": {
+    "min": 222.30000467970967,
+    "mean": 21024.416033513262,
+    "p50": 19907.800015062094,
+    "p95": 46344.20003276318,
+    "p99": 72897.90001232177,
+    "p99_9": 358909.50000612065,
+    "max": 381198.49999202415
+  },
+  "pcr_evidence_head": "f3ff241d5d51ae64b7726f24eac45276700c14ca3693dfd2c19e312786638977",
+  "verdict": "PHASE_3_SATURATION_SUCCESS"
+}

@@ -1,0 +1,11 @@
+{
+  "trial_id": "TRIAL_EPISTEMIC_001",
+  "fault_window": "C",
+  "execution_id": "LINEAGE_ALPHA_EPISTEMIC_001",
+  "operation_id": "OP_EPISTEMIC_MARS_1789919546066",
+  "permit_digest": "745965c414974432",
+  "epoch": 1,
+  "process_id": 22384,
+  "barrier_name": "BARRIER_C_REACHED",
+  "timestamp": 1789919546.451725
+}

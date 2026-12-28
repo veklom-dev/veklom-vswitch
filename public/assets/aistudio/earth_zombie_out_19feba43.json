@@ -1,0 +1,13 @@
+[
+  {
+    "attack": "REPLAY_OP_5",
+    "status": "HISTORICAL_READBACK",
+    "code": 200
+  },
+  {
+    "attack": "NEW_OP_11",
+    "status": "DENIED_STALE_EPOCH",
+    "code": 403,
+    "diag": "Presented epoch 1 < Active epoch 2"
+  }
+]

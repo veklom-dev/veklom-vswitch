@@ -1,0 +1,27 @@
+{
+  "benchmark": "MULTI-BODY PARTITION RECONCILIATION & HARDWARE KEY RATCHET",
+  "cryptographic_primitive": "Authentic Ed25519 + SHA-256 PCR Hardware Chain",
+  "baseline_synced_counter": 12,
+  "earth_stale_operations": 2,
+  "luna_key_ratchet_report": {
+    "status": "ROTATION_COMPLETE",
+    "old_epoch": 2,
+    "new_epoch": 3,
+    "new_public_key": "a420266362f2dbc1da5dc41b16e3e27dd4b9987fab03acd61edf5a738d0a3701",
+    "rotation_proof_sig": "da44b9f5e98aec05ae35daf1ca1eba43feb8a65d9dc7ddb9d0cc258d127ef62692119507a33b1fc0855203624a78310d6b7c71601ef4a9c347eceb55295fc60d",
+    "pcr_evidence_head": "47e5e953d25a1be8f2018e6f11a229f0c464005d3a8608457c4ae7057c4dc2ae"
+  },
+  "luna_epoch_3_commits": 1,
+  "zombie_attack_result": {
+    "status": "DENIED_STALE_EPOCH",
+    "diagnostic": "Presented epoch 2 < Active epoch 3",
+    "blocked": true
+  },
+  "reconciliation_report": {
+    "merged_count": 0,
+    "dropped_stale_count": 4,
+    "final_luna_ledger_size": 3
+  },
+  "evidence_grade": "E4",
+  "verdict": "PARTITION_RECONCILIATION_KEY_RATCHET_VERIFIED_E4"
+}

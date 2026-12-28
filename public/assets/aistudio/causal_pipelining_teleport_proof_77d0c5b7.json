@@ -1,0 +1,17 @@
+{
+  "benchmark": "V-CHIP CAUSAL PIPELINING & SUBSTRATE TELEPORTATION",
+  "total_operations": 1000,
+  "pre_crash_tokens_earth": 650,
+  "lost_acks_simulated": 287,
+  "crash_point": "Token #650 (Earth Hard Crash)",
+  "teleport_target": "LUNA_SECONDARY_MANIFESTATION",
+  "teleport_duration_ms": 270.54,
+  "reconciled_readbacks_delta_c_zero": 287,
+  "reconciled_fresh_commits_epoch_2": 350,
+  "physical_ledger_total_commits": 1000,
+  "epoch_1_commits": 650,
+  "epoch_2_commits": 350,
+  "zombie_stale_epoch_blocked": true,
+  "evidence_grade": "E4",
+  "falsification_verdict": "VERIFIED_SUBSTRATE_INDEPENDENT_E4"
+}

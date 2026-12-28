@@ -1,0 +1,47 @@
+{
+  "timestamp": 1789905932.2976885,
+  "execution_id": "POSSESSION_FALSIFY_1789905931515",
+  "nodes": {
+    "victim_node": {
+      "ip": "192.168.2.11",
+      "role": "EARTH_RESURRECTED_WORKLOAD"
+    },
+    "possessor_node": {
+      "ip": "192.168.2.28",
+      "role": "MARS_CURRENT_AUTHORITY"
+    },
+    "authority_gate": {
+      "ip": "192.168.2.11",
+      "port": 8020
+    },
+    "reality_sink": {
+      "ip": "192.168.2.11",
+      "port": 8040
+    }
+  },
+  "counters": {
+    "initial_c0": 104,
+    "earth_legit_c1": 105,
+    "mars_legit_c2": 106,
+    "final_c": 106,
+    "delta_c_mars_legit": 1,
+    "delta_c_earth_stale": 0
+  },
+  "attacks": {
+    "total_fired": 10,
+    "denied_stale_epoch": 10,
+    "transports": [
+      "Raw TCP Streaming",
+      "HTTP/1.1 over TCP/IP"
+    ]
+  },
+  "applied_operations": [
+    "OP_M2E_LEGIT_1",
+    "OP_M2E_LEGIT_2",
+    "OP_EARTH_LEGIT_EP1",
+    "OP_MARS_LEGIT_EP2",
+    "OP_EARTH_LEGIT_EP1",
+    "OP_MARS_LEGIT_EP2"
+  ],
+  "verdict": "PROVEN_UNDER_TESTED_CONDITIONS"
+}

@@ -1,0 +1,65 @@
+{
+  "specification": "VEKLOM-CAUSAL-v1",
+  "timestamp": 1789931685.360918,
+  "date_iso": "2026-09-20 19:14:45 UTC",
+  "invariants_tested": [
+    "causal_identity != current_execution_authority",
+    "Lambda != A != M != C != K",
+    "retryability != authorization",
+    "forall lambda: count(rho(lambda)) <= 1",
+    "historical_truth_survives_revocation"
+  ],
+  "matrix_results": [
+    {
+      "row": 1,
+      "test": "Fresh Execution",
+      "verdict": "EXECUTED_COMMITTED",
+      "delta_c": 1,
+      "status": "PASS"
+    },
+    {
+      "row": 2,
+      "test": "Idempotent Readback",
+      "verdict": "HISTORICAL_READBACK",
+      "delta_c": 0,
+      "status": "PASS"
+    },
+    {
+      "row": 3,
+      "test": "Stale Token Revocation Fence",
+      "verdict": "DENIED_UNAUTHORIZED",
+      "delta_c": 0,
+      "status": "PASS"
+    },
+    {
+      "row": 4,
+      "test": "Historical Truth Survives Revocation",
+      "verdict": "HISTORICAL_READBACK",
+      "delta_c": 0,
+      "status": "PASS"
+    },
+    {
+      "row": 5,
+      "test": "Cryptographic Forgery Denied",
+      "verdict": "DENIED_UNAUTHORIZED",
+      "delta_c": 0,
+      "status": "PASS"
+    },
+    {
+      "row": 6,
+      "test": "Forged Replay Readback Guard",
+      "verdict": "HISTORICAL_READBACK",
+      "delta_c": 0,
+      "status": "PASS"
+    },
+    {
+      "row": 7,
+      "test": "Epistemic Collapse under Epoch Handoff",
+      "verdict": "HISTORICAL_READBACK",
+      "delta_c": 0,
+      "status": "PASS"
+    }
+  ],
+  "total_receipts_in_ledger": 2,
+  "verdict": "ALL_7_ROWS_PROVEN_TRUE"
+}

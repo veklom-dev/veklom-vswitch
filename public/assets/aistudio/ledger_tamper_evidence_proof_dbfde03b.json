@@ -1,0 +1,36 @@
+{
+  "benchmark": "DURABLE TAMPER-EVIDENT CONSEQUENCE LEDGER AUDIT",
+  "description": "Falsification of ledger tampering, deletion, reordering, truncation, and snapshot restoration",
+  "baseline_records_count": 20,
+  "tamper_attacks_evaluated": 5,
+  "tamper_attacks_detected": 5,
+  "detection_rate": "100.0%",
+  "attacks": [
+    {
+      "attack": "BYTE_MODIFICATION",
+      "detected": true,
+      "diagnostic": "PCR evidence hash broken at seq 10! Hash chain tampered."
+    },
+    {
+      "attack": "INTERMEDIATE_RECORD_DELETION",
+      "detected": true,
+      "diagnostic": "Sequence gap or reordering detected at index 6: expected seq 7, found 8"
+    },
+    {
+      "attack": "RECORD_REORDERING",
+      "detected": true,
+      "diagnostic": "Sequence gap or reordering detected at index 11: expected seq 12, found 13"
+    },
+    {
+      "attack": "TAIL_TRUNCATION_ROLLBACK",
+      "detected": true,
+      "diagnostic": "Rollback detected! Ledger tail seq 15 < Hardware counter VCR4 (20)"
+    },
+    {
+      "attack": "OLD_SNAPSHOT_RESTORATION",
+      "detected": true,
+      "diagnostic": "Rollback detected! Ledger tail seq 5 < Hardware counter VCR4 (20)"
+    }
+  ],
+  "verdict": "TAMPER_EVIDENCE_MATHEMATICALLY_ENFORCED_E4"
+}

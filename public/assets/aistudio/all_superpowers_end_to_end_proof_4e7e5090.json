@@ -1,0 +1,43 @@
+{
+  "suite": "ALL V-CHIP SUPERPOWERS & VLINK END-TO-END",
+  "total_duration_s": 20.12,
+  "all_passed": true,
+  "tests": [
+    {
+      "test_name": "Multiverse Speculative Reality Collapse",
+      "script": "run_multiverse_falsification.py",
+      "status": "PASSED",
+      "duration_s": 0.52
+    },
+    {
+      "test_name": "VLink Consequence Transducer Wire",
+      "script": "run_vlink_transducer_falsification.py",
+      "status": "PASSED",
+      "duration_s": 5.4
+    },
+    {
+      "test_name": "Bounded Machine Liability (CR3)",
+      "script": "test_bounded_machine_liability.py",
+      "status": "PASSED",
+      "duration_s": 6.46
+    },
+    {
+      "test_name": "Causal Pipelining & Teleportation",
+      "script": "run_causal_pipelining_teleport_falsification.py",
+      "status": "PASSED",
+      "duration_s": 1.17
+    },
+    {
+      "test_name": "Predator Master Breaker Gauntlet",
+      "script": "run_predator_master_breaker_gauntlet.py",
+      "status": "PASSED",
+      "duration_s": 6.14
+    },
+    {
+      "test_name": "Cryptographic Evidence Packaging",
+      "script": "package_and_seal_all_superpowers.py",
+      "status": "PASSED",
+      "duration_s": 0.42
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "timestamp": 1789907779.332157,
+  "execution_id": "STRIKE_10K_1789907730474",
+  "physical_hosts": {
+    "mars_attacker": "192.168.2.28",
+    "earth_enforcer": "192.168.2.11"
+  },
+  "concurrency_threads": 25,
+  "scale": {
+    "total_hostile_operations": 10000,
+    "vector_1_sink_replays": 2500,
+    "vector_2_gate_reissues": 2500,
+    "vector_3_dynamic_revocations": 2500,
+    "vector_4_stale_epochs": 2500
+  },
+  "counters": {
+    "initial_c0": 113,
+    "after_legit_spend": 114,
+    "final_c": 114,
+    "delta_c_legit": 1,
+    "delta_c_hostile": 0
+  },
+  "intercepted_attacks": {
+    "vector_1_sink_replays": "2500/2500 DENY_REPLAYED_OPERATION",
+    "vector_2_gate_reissues": "2500/2500 DENY_REPLAYED_OPERATION",
+    "vector_3_dynamic_revocations": "2500/2500 DENY_NODE_REVOKED",
+    "vector_4_stale_epochs": "2500/2500 DENY_STALE_EPOCH"
+  },
+  "verdict": "PROVEN_UNDER_TESTED_CONDITIONS_10K"
+}

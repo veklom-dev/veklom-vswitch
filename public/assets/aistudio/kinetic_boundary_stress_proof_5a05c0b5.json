@@ -1,0 +1,19 @@
+{
+  "benchmark": "VEKLOM OS RC1 KINETIC BOUNDARY STRESS TEST",
+  "target_workspace": "C:\\Users\\antho\\Downloads\\veklom-capability-os-rc1",
+  "vlink_commit_sha": "d7069a64294c8afde2c48060d8a5422364a84736",
+  "cappo_commit_sha": "f47417c93956b7bc40cda40e74f1007b3a15f17b",
+  "total_speculative_timelines": 10000,
+  "duration_ms": 188.538,
+  "throughput_ops_sec": 53039.71,
+  "collapsed_count": 3,
+  "pruned_anomalies": 0,
+  "limit_breaches": 1,
+  "fenced_drops": 9996,
+  "physical_hardware_mutations": 3,
+  "final_kinetic_state": "EXECUTE_STEP_ROTATION_VECTOR_45_DEGREES",
+  "physical_actuator_file": "C:\\Users\\antho\\Documents\\Codex\\2026-09-16\\w\\work\\veklom-m1p2\\vchip\\physical_actuator_hardware.bin",
+  "physical_records_on_disk": 3,
+  "evidence_grade": "E4",
+  "verdict": "KINETIC_BOUNDARY_ISOLATION_PROVEN_E4"
+}

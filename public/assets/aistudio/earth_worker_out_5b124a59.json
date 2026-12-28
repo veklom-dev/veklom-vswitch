@@ -1,0 +1,43 @@
+{
+  "telemetry": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "hostname": "6445b8da5a7e",
+    "pid": 1,
+    "boot_id": "3b05db09-1dd3-42a5-b4ee-34875d499c8e",
+    "ip": "172.17.0.2"
+  },
+  "results": [
+    {
+      "op": 1,
+      "status": "EXECUTED_COMMITTED",
+      "code": 200,
+      "counter": 1
+    },
+    {
+      "op": 2,
+      "status": "EXECUTED_COMMITTED",
+      "code": 200,
+      "counter": 2
+    },
+    {
+      "op": 3,
+      "status": "EXECUTED_COMMITTED",
+      "code": 200,
+      "counter": 3
+    },
+    {
+      "op": 4,
+      "status": "EXECUTED_COMMITTED",
+      "code": 200,
+      "counter": 4
+    },
+    {
+      "op": 5,
+      "status": "NETWORK_TERMINATION",
+      "code": -1,
+      "exception": "Remote end closed connection without response",
+      "type": "RemoteDisconnected"
+    }
+  ]
+}

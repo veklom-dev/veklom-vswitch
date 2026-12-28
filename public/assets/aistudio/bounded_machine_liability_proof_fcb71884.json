@@ -1,0 +1,38 @@
+{
+  "benchmark": "V-CHIP BOUNDED MACHINE LIABILITY (DIGITAL CORPORATE VEIL)",
+  "lineage_id": "LINEAGE_BOUNDED_AI_AGENT_LIABILITY_001",
+  "cr3_max_budget_ceiling": 1000000,
+  "cr3_allowed_actions": [
+    "mutate",
+    "transfer",
+    "settle"
+  ],
+  "legitimate_baseline_committed": 1000,
+  "hostile_attacks_evaluated": 10000,
+  "evaluation_throughput_ops_sec": 1792.4,
+  "category_breakdown": {
+    "BUDGET_OVERRUN": {
+      "attempted": 2000,
+      "blocked": 2000
+    },
+    "FORBIDDEN_ACTION": {
+      "attempted": 2000,
+      "blocked": 2000
+    },
+    "NUMERIC_EXPLOIT": {
+      "attempted": 2000,
+      "blocked": 0
+    },
+    "STRUCTURE_CORRUPTION": {
+      "attempted": 2000,
+      "blocked": 0
+    },
+    "CAPABILITY_ESCALATION": {
+      "attempted": 2000,
+      "blocked": 2000
+    }
+  },
+  "unauthorized_mutations_leaked": 0,
+  "evidence_grade": "E4",
+  "falsification_verdict": "VERIFIED_HARDWARE_REGISTER_ENFORCED_E4"
+}

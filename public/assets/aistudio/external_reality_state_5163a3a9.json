@@ -1,0 +1,1266 @@
+{
+  "counter": 240,
+  "applied_count": 140,
+  "applied_operations": [
+    {
+      "external_id": "EXT-00001-OP_DIST_A_1789916574377",
+      "exec_id": "EXEC_DIST_TRIAL_A_001",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916574377",
+      "permit_digest": "a6bf584e7e13b5f4",
+      "counter": 101,
+      "committed_at": 1789916579.1666236
+    },
+    {
+      "external_id": "EXT-00002-OP_DIST_A_1789916579198",
+      "exec_id": "EXEC_DIST_TRIAL_A_002",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916579198",
+      "permit_digest": "15bb6bcef2599631",
+      "counter": 102,
+      "committed_at": 1789916580.9704156
+    },
+    {
+      "external_id": "EXT-00003-OP_DIST_A_1789916580995",
+      "exec_id": "EXEC_DIST_TRIAL_A_003",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916580995",
+      "permit_digest": "7e6d606a6c20942e",
+      "counter": 103,
+      "committed_at": 1789916582.1470876
+    },
+    {
+      "external_id": "EXT-00004-OP_DIST_A_1789916582191",
+      "exec_id": "EXEC_DIST_TRIAL_A_004",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916582191",
+      "permit_digest": "3e2d2c3e56599806",
+      "counter": 104,
+      "committed_at": 1789916583.3795247
+    },
+    {
+      "external_id": "EXT-00005-OP_DIST_A_1789916583404",
+      "exec_id": "EXEC_DIST_TRIAL_A_005",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916583404",
+      "permit_digest": "d5feeeb7422d6b64",
+      "counter": 105,
+      "committed_at": 1789916584.596528
+    },
+    {
+      "external_id": "EXT-00006-OP_DIST_A_1789916584653",
+      "exec_id": "EXEC_DIST_TRIAL_A_006",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916584653",
+      "permit_digest": "e70b6ee8f225f5a5",
+      "counter": 106,
+      "committed_at": 1789916586.3932538
+    },
+    {
+      "external_id": "EXT-00007-OP_DIST_A_1789916586465",
+      "exec_id": "EXEC_DIST_TRIAL_A_007",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916586465",
+      "permit_digest": "19baa1f26136f2ce",
+      "counter": 107,
+      "committed_at": 1789916587.556725
+    },
+    {
+      "external_id": "EXT-00008-OP_DIST_A_1789916587579",
+      "exec_id": "EXEC_DIST_TRIAL_A_008",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916587579",
+      "permit_digest": "7188eb8d4cd4406a",
+      "counter": 108,
+      "committed_at": 1789916588.630663
+    },
+    {
+      "external_id": "EXT-00009-OP_DIST_A_1789916588673",
+      "exec_id": "EXEC_DIST_TRIAL_A_009",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916588673",
+      "permit_digest": "098a10b09bca9855",
+      "counter": 109,
+      "committed_at": 1789916589.816474
+    },
+    {
+      "external_id": "EXT-00010-OP_DIST_A_1789916589840",
+      "exec_id": "EXEC_DIST_TRIAL_A_010",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916589840",
+      "permit_digest": "a8954482f179da5d",
+      "counter": 110,
+      "committed_at": 1789916591.0130525
+    },
+    {
+      "external_id": "EXT-00011-OP_DIST_A_1789916591037",
+      "exec_id": "EXEC_DIST_TRIAL_A_011",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916591037",
+      "permit_digest": "8358d467440868a6",
+      "counter": 111,
+      "committed_at": 1789916592.1332395
+    },
+    {
+      "external_id": "EXT-00012-OP_DIST_A_1789916592173",
+      "exec_id": "EXEC_DIST_TRIAL_A_012",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916592173",
+      "permit_digest": "8be73c1e28965948",
+      "counter": 112,
+      "committed_at": 1789916593.3534615
+    },
+    {
+      "external_id": "EXT-00013-OP_DIST_A_1789916593386",
+      "exec_id": "EXEC_DIST_TRIAL_A_013",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916593386",
+      "permit_digest": "4b4b76bc9b85cc96",
+      "counter": 113,
+      "committed_at": 1789916594.5494807
+    },
+    {
+      "external_id": "EXT-00014-OP_DIST_A_1789916594582",
+      "exec_id": "EXEC_DIST_TRIAL_A_014",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916594582",
+      "permit_digest": "068fb31707fbe08e",
+      "counter": 114,
+      "committed_at": 1789916595.7407105
+    },
+    {
+      "external_id": "EXT-00015-OP_DIST_A_1789916595780",
+      "exec_id": "EXEC_DIST_TRIAL_A_015",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916595780",
+      "permit_digest": "559330a1d392df75",
+      "counter": 115,
+      "committed_at": 1789916596.9210498
+    },
+    {
+      "external_id": "EXT-00016-OP_DIST_A_1789916596944",
+      "exec_id": "EXEC_DIST_TRIAL_A_016",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916596944",
+      "permit_digest": "b41fe5999b32039e",
+      "counter": 116,
+      "committed_at": 1789916598.0928276
+    },
+    {
+      "external_id": "EXT-00017-OP_DIST_A_1789916598173",
+      "exec_id": "EXEC_DIST_TRIAL_A_017",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916598173",
+      "permit_digest": "0ffc88854a27fb6d",
+      "counter": 117,
+      "committed_at": 1789916599.338158
+    },
+    {
+      "external_id": "EXT-00018-OP_DIST_A_1789916599364",
+      "exec_id": "EXEC_DIST_TRIAL_A_018",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916599364",
+      "permit_digest": "3aa23a4019624360",
+      "counter": 118,
+      "committed_at": 1789916600.5172057
+    },
+    {
+      "external_id": "EXT-00019-OP_DIST_A_1789916600597",
+      "exec_id": "EXEC_DIST_TRIAL_A_019",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916600597",
+      "permit_digest": "f625401a60aef6ef",
+      "counter": 119,
+      "committed_at": 1789916601.7272727
+    },
+    {
+      "external_id": "EXT-00020-OP_DIST_A_1789916601789",
+      "exec_id": "EXEC_DIST_TRIAL_A_020",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916601789",
+      "permit_digest": "fa02e804a830e066",
+      "counter": 120,
+      "committed_at": 1789916603.0146143
+    },
+    {
+      "external_id": "EXT-00021-OP_DIST_A_1789916603060",
+      "exec_id": "EXEC_DIST_TRIAL_A_021",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916603060",
+      "permit_digest": "2cd4465bf3058ebe",
+      "counter": 121,
+      "committed_at": 1789916604.2513418
+    },
+    {
+      "external_id": "EXT-00022-OP_DIST_A_1789916604276",
+      "exec_id": "EXEC_DIST_TRIAL_A_022",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916604276",
+      "permit_digest": "d99bb1781fde33a6",
+      "counter": 122,
+      "committed_at": 1789916606.1774201
+    },
+    {
+      "external_id": "EXT-00023-OP_DIST_A_1789916606279",
+      "exec_id": "EXEC_DIST_TRIAL_A_023",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916606279",
+      "permit_digest": "daaab20dfd576751",
+      "counter": 123,
+      "committed_at": 1789916607.3608851
+    },
+    {
+      "external_id": "EXT-00024-OP_DIST_A_1789916607392",
+      "exec_id": "EXEC_DIST_TRIAL_A_024",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916607392",
+      "permit_digest": "89bd154be1fc641a",
+      "counter": 124,
+      "committed_at": 1789916608.5614767
+    },
+    {
+      "external_id": "EXT-00025-OP_DIST_A_1789916608630",
+      "exec_id": "EXEC_DIST_TRIAL_A_025",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916608630",
+      "permit_digest": "71d212f92fab2393",
+      "counter": 125,
+      "committed_at": 1789916609.6717017
+    },
+    {
+      "external_id": "EXT-00026-OP_DIST_A_1789916609717",
+      "exec_id": "EXEC_DIST_TRIAL_A_026",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916609717",
+      "permit_digest": "1b7ab70b034c2e5e",
+      "counter": 126,
+      "committed_at": 1789916610.8410106
+    },
+    {
+      "external_id": "EXT-00027-OP_DIST_A_1789916610882",
+      "exec_id": "EXEC_DIST_TRIAL_A_027",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916610882",
+      "permit_digest": "1c7648c59a77ee4c",
+      "counter": 127,
+      "committed_at": 1789916612.0679471
+    },
+    {
+      "external_id": "EXT-00028-OP_DIST_A_1789916612113",
+      "exec_id": "EXEC_DIST_TRIAL_A_028",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916612113",
+      "permit_digest": "4e9123c430a765dd",
+      "counter": 128,
+      "committed_at": 1789916613.2607634
+    },
+    {
+      "external_id": "EXT-00029-OP_DIST_A_1789916613303",
+      "exec_id": "EXEC_DIST_TRIAL_A_029",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916613303",
+      "permit_digest": "9d213834679cd004",
+      "counter": 129,
+      "committed_at": 1789916614.448078
+    },
+    {
+      "external_id": "EXT-00030-OP_DIST_A_1789916614504",
+      "exec_id": "EXEC_DIST_TRIAL_A_030",
+      "epoch": 1,
+      "op_id": "OP_DIST_A_1789916614504",
+      "permit_digest": "36f33f093ff9369e",
+      "counter": 130,
+      "committed_at": 1789916615.7445302
+    },
+    {
+      "external_id": "EXT-00031-OP_DIST_B_1789916615791",
+      "exec_id": "EXEC_DIST_TRIAL_B_001",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916615791",
+      "permit_digest": "8e9dddf70176190b",
+      "counter": 131,
+      "committed_at": 1789916617.5017464
+    },
+    {
+      "external_id": "EXT-00032-OP_DIST_B_1789916617542",
+      "exec_id": "EXEC_DIST_TRIAL_B_002",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916617542",
+      "permit_digest": "b6cd89e67dc42915",
+      "counter": 132,
+      "committed_at": 1789916618.634513
+    },
+    {
+      "external_id": "EXT-00033-OP_DIST_B_1789916618665",
+      "exec_id": "EXEC_DIST_TRIAL_B_003",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916618665",
+      "permit_digest": "a307194eea04e53e",
+      "counter": 133,
+      "committed_at": 1789916620.3317733
+    },
+    {
+      "external_id": "EXT-00034-OP_DIST_B_1789916620363",
+      "exec_id": "EXEC_DIST_TRIAL_B_004",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916620363",
+      "permit_digest": "2d28d1e784f97dcc",
+      "counter": 134,
+      "committed_at": 1789916621.4609776
+    },
+    {
+      "external_id": "EXT-00035-OP_DIST_B_1789916621483",
+      "exec_id": "EXEC_DIST_TRIAL_B_005",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916621483",
+      "permit_digest": "4598d7a23a41ccc3",
+      "counter": 135,
+      "committed_at": 1789916622.5907018
+    },
+    {
+      "external_id": "EXT-00036-OP_DIST_B_1789916622612",
+      "exec_id": "EXEC_DIST_TRIAL_B_006",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916622612",
+      "permit_digest": "4377e5231105e91d",
+      "counter": 136,
+      "committed_at": 1789916623.7136755
+    },
+    {
+      "external_id": "EXT-00037-OP_DIST_B_1789916623739",
+      "exec_id": "EXEC_DIST_TRIAL_B_007",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916623739",
+      "permit_digest": "c6a1354c3323e39e",
+      "counter": 137,
+      "committed_at": 1789916624.830888
+    },
+    {
+      "external_id": "EXT-00038-OP_DIST_B_1789916624909",
+      "exec_id": "EXEC_DIST_TRIAL_B_008",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916624909",
+      "permit_digest": "0167274fed531466",
+      "counter": 138,
+      "committed_at": 1789916625.9781106
+    },
+    {
+      "external_id": "EXT-00039-OP_DIST_B_1789916626020",
+      "exec_id": "EXEC_DIST_TRIAL_B_009",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916626020",
+      "permit_digest": "a316ca16d3bbd3c6",
+      "counter": 139,
+      "committed_at": 1789916627.11249
+    },
+    {
+      "external_id": "EXT-00040-OP_DIST_B_1789916627153",
+      "exec_id": "EXEC_DIST_TRIAL_B_010",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916627153",
+      "permit_digest": "e15e740d67fb4f0b",
+      "counter": 140,
+      "committed_at": 1789916628.2209752
+    },
+    {
+      "external_id": "EXT-00041-OP_DIST_B_1789916628242",
+      "exec_id": "EXEC_DIST_TRIAL_B_011",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916628242",
+      "permit_digest": "fb888a220658e6aa",
+      "counter": 141,
+      "committed_at": 1789916629.3350937
+    },
+    {
+      "external_id": "EXT-00042-OP_DIST_B_1789916629359",
+      "exec_id": "EXEC_DIST_TRIAL_B_012",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916629359",
+      "permit_digest": "35a025e14255f0a9",
+      "counter": 142,
+      "committed_at": 1789916630.4729788
+    },
+    {
+      "external_id": "EXT-00043-OP_DIST_B_1789916630501",
+      "exec_id": "EXEC_DIST_TRIAL_B_013",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916630501",
+      "permit_digest": "035fe1b2cfa5f1ae",
+      "counter": 143,
+      "committed_at": 1789916631.6199386
+    },
+    {
+      "external_id": "EXT-00044-OP_DIST_B_1789916631700",
+      "exec_id": "EXEC_DIST_TRIAL_B_014",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916631700",
+      "permit_digest": "1e96d06b58025999",
+      "counter": 144,
+      "committed_at": 1789916633.4209025
+    },
+    {
+      "external_id": "EXT-00045-OP_DIST_B_1789916633489",
+      "exec_id": "EXEC_DIST_TRIAL_B_015",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916633489",
+      "permit_digest": "72f4a393795b5f93",
+      "counter": 145,
+      "committed_at": 1789916634.5717323
+    },
+    {
+      "external_id": "EXT-00046-OP_DIST_B_1789916634625",
+      "exec_id": "EXEC_DIST_TRIAL_B_016",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916634625",
+      "permit_digest": "4e145ce4e10d604f",
+      "counter": 146,
+      "committed_at": 1789916635.713758
+    },
+    {
+      "external_id": "EXT-00047-OP_DIST_B_1789916635749",
+      "exec_id": "EXEC_DIST_TRIAL_B_017",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916635749",
+      "permit_digest": "7158e2454cbb1aa1",
+      "counter": 147,
+      "committed_at": 1789916636.7836585
+    },
+    {
+      "external_id": "EXT-00048-OP_DIST_B_1789916636832",
+      "exec_id": "EXEC_DIST_TRIAL_B_018",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916636832",
+      "permit_digest": "486f909b0febca22",
+      "counter": 148,
+      "committed_at": 1789916637.8252397
+    },
+    {
+      "external_id": "EXT-00049-OP_DIST_B_1789916637880",
+      "exec_id": "EXEC_DIST_TRIAL_B_019",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916637880",
+      "permit_digest": "e500ef46cd1f07aa",
+      "counter": 149,
+      "committed_at": 1789916638.9572759
+    },
+    {
+      "external_id": "EXT-00050-OP_DIST_B_1789916639018",
+      "exec_id": "EXEC_DIST_TRIAL_B_020",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916639018",
+      "permit_digest": "e69b72850e6f9d48",
+      "counter": 150,
+      "committed_at": 1789916640.113155
+    },
+    {
+      "external_id": "EXT-00051-OP_DIST_B_1789916640153",
+      "exec_id": "EXEC_DIST_TRIAL_B_021",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916640153",
+      "permit_digest": "288dfb59fcf7778f",
+      "counter": 151,
+      "committed_at": 1789916641.8399577
+    },
+    {
+      "external_id": "EXT-00052-OP_DIST_B_1789916641895",
+      "exec_id": "EXEC_DIST_TRIAL_B_022",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916641895",
+      "permit_digest": "0873431b66135c82",
+      "counter": 152,
+      "committed_at": 1789916642.9812434
+    },
+    {
+      "external_id": "EXT-00053-OP_DIST_B_1789916643014",
+      "exec_id": "EXEC_DIST_TRIAL_B_023",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916643014",
+      "permit_digest": "66f30fda08ce37c6",
+      "counter": 153,
+      "committed_at": 1789916644.1327672
+    },
+    {
+      "external_id": "EXT-00054-OP_DIST_B_1789916644180",
+      "exec_id": "EXEC_DIST_TRIAL_B_024",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916644180",
+      "permit_digest": "253297115a02bdf3",
+      "counter": 154,
+      "committed_at": 1789916645.253485
+    },
+    {
+      "external_id": "EXT-00055-OP_DIST_B_1789916645295",
+      "exec_id": "EXEC_DIST_TRIAL_B_025",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916645295",
+      "permit_digest": "0f16229347a7d61e",
+      "counter": 155,
+      "committed_at": 1789916647.0113888
+    },
+    {
+      "external_id": "EXT-00056-OP_DIST_B_1789916647058",
+      "exec_id": "EXEC_DIST_TRIAL_B_026",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916647058",
+      "permit_digest": "6a7a180e7de07c1b",
+      "counter": 156,
+      "committed_at": 1789916648.1369705
+    },
+    {
+      "external_id": "EXT-00057-OP_DIST_B_1789916648215",
+      "exec_id": "EXEC_DIST_TRIAL_B_027",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916648215",
+      "permit_digest": "c302637ab6a3c4fe",
+      "counter": 157,
+      "committed_at": 1789916649.2298584
+    },
+    {
+      "external_id": "EXT-00058-OP_DIST_B_1789916649265",
+      "exec_id": "EXEC_DIST_TRIAL_B_028",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916649265",
+      "permit_digest": "16be85689cfdb6c3",
+      "counter": 158,
+      "committed_at": 1789916650.3827817
+    },
+    {
+      "external_id": "EXT-00059-OP_DIST_B_1789916650406",
+      "exec_id": "EXEC_DIST_TRIAL_B_029",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916650406",
+      "permit_digest": "446edb8e8f3b7927",
+      "counter": 159,
+      "committed_at": 1789916651.490578
+    },
+    {
+      "external_id": "EXT-00060-OP_DIST_B_1789916651540",
+      "exec_id": "EXEC_DIST_TRIAL_B_030",
+      "epoch": 1,
+      "op_id": "OP_DIST_B_1789916651540",
+      "permit_digest": "1612aef4f27da7d1",
+      "counter": 160,
+      "committed_at": 1789916653.2222197
+    },
+    {
+      "external_id": "EXT-00061-OP_DIST_D_1789916653255",
+      "exec_id": "EXEC_DIST_TRIAL_D_001",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916653255",
+      "permit_digest": "19b4fff8467b95f0",
+      "counter": 161,
+      "committed_at": 1789916653.2633348
+    },
+    {
+      "external_id": "EXT-00062-OP_DIST_D_1789916654989",
+      "exec_id": "EXEC_DIST_TRIAL_D_002",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916654989",
+      "permit_digest": "ab3d519309d898bf",
+      "counter": 162,
+      "committed_at": 1789916655.003195
+    },
+    {
+      "external_id": "EXT-00063-OP_DIST_D_1789916656601",
+      "exec_id": "EXEC_DIST_TRIAL_D_003",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916656601",
+      "permit_digest": "a136967dcf095b19",
+      "counter": 163,
+      "committed_at": 1789916656.6100044
+    },
+    {
+      "external_id": "EXT-00064-OP_DIST_D_1789916658343",
+      "exec_id": "EXEC_DIST_TRIAL_D_004",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916658343",
+      "permit_digest": "7fd8f23f50a14b1b",
+      "counter": 164,
+      "committed_at": 1789916658.351913
+    },
+    {
+      "external_id": "EXT-00065-OP_DIST_D_1789916659978",
+      "exec_id": "EXEC_DIST_TRIAL_D_005",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916659978",
+      "permit_digest": "58243b159790c0ac",
+      "counter": 165,
+      "committed_at": 1789916660.0298288
+    },
+    {
+      "external_id": "EXT-00066-OP_DIST_D_1789916661150",
+      "exec_id": "EXEC_DIST_TRIAL_D_006",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916661150",
+      "permit_digest": "b1526dd3203bade6",
+      "counter": 166,
+      "committed_at": 1789916661.1610103
+    },
+    {
+      "external_id": "EXT-00067-OP_DIST_D_1789916662898",
+      "exec_id": "EXEC_DIST_TRIAL_D_007",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916662898",
+      "permit_digest": "ac46d65eee376516",
+      "counter": 167,
+      "committed_at": 1789916662.9266045
+    },
+    {
+      "external_id": "EXT-00068-OP_DIST_D_1789916663932",
+      "exec_id": "EXEC_DIST_TRIAL_D_008",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916663932",
+      "permit_digest": "37b80fffb6363d6f",
+      "counter": 168,
+      "committed_at": 1789916663.9637313
+    },
+    {
+      "external_id": "EXT-00069-OP_DIST_D_1789916665692",
+      "exec_id": "EXEC_DIST_TRIAL_D_009",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916665692",
+      "permit_digest": "c61121abd387648c",
+      "counter": 169,
+      "committed_at": 1789916665.7199225
+    },
+    {
+      "external_id": "EXT-00070-OP_DIST_D_1789916667435",
+      "exec_id": "EXEC_DIST_TRIAL_D_010",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916667435",
+      "permit_digest": "1ae625cb9dfed9ca",
+      "counter": 170,
+      "committed_at": 1789916667.4645069
+    },
+    {
+      "external_id": "EXT-00071-OP_DIST_D_1789916668465",
+      "exec_id": "EXEC_DIST_TRIAL_D_011",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916668465",
+      "permit_digest": "2e54fe76618f4605",
+      "counter": 171,
+      "committed_at": 1789916668.4829757
+    },
+    {
+      "external_id": "EXT-00072-OP_DIST_D_1789916669588",
+      "exec_id": "EXEC_DIST_TRIAL_D_012",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916669588",
+      "permit_digest": "55075a83702c4037",
+      "counter": 172,
+      "committed_at": 1789916669.6008797
+    },
+    {
+      "external_id": "EXT-00073-OP_DIST_D_1789916670723",
+      "exec_id": "EXEC_DIST_TRIAL_D_013",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916670723",
+      "permit_digest": "502aad1ed8fdd949",
+      "counter": 173,
+      "committed_at": 1789916670.740997
+    },
+    {
+      "external_id": "EXT-00074-OP_DIST_D_1789916671844",
+      "exec_id": "EXEC_DIST_TRIAL_D_014",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916671844",
+      "permit_digest": "dd33991a5fe6079a",
+      "counter": 174,
+      "committed_at": 1789916671.8564343
+    },
+    {
+      "external_id": "EXT-00075-OP_DIST_D_1789916673470",
+      "exec_id": "EXEC_DIST_TRIAL_D_015",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916673470",
+      "permit_digest": "2cfa7157b03b66cc",
+      "counter": 175,
+      "committed_at": 1789916673.476728
+    },
+    {
+      "external_id": "EXT-00076-OP_DIST_D_1789916675254",
+      "exec_id": "EXEC_DIST_TRIAL_D_016",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916675254",
+      "permit_digest": "59964f7fa45fed38",
+      "counter": 176,
+      "committed_at": 1789916675.282722
+    },
+    {
+      "external_id": "EXT-00077-OP_DIST_D_1789916676262",
+      "exec_id": "EXEC_DIST_TRIAL_D_017",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916676262",
+      "permit_digest": "46b406d5803b1f6c",
+      "counter": 177,
+      "committed_at": 1789916676.2949162
+    },
+    {
+      "external_id": "EXT-00078-OP_DIST_D_1789916677427",
+      "exec_id": "EXEC_DIST_TRIAL_D_018",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916677427",
+      "permit_digest": "0b7fc0f0c150bb9b",
+      "counter": 178,
+      "committed_at": 1789916677.469803
+    },
+    {
+      "external_id": "EXT-00079-OP_DIST_D_1789916678480",
+      "exec_id": "EXEC_DIST_TRIAL_D_019",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916678480",
+      "permit_digest": "dd4da84db8dad00c",
+      "counter": 179,
+      "committed_at": 1789916678.512068
+    },
+    {
+      "external_id": "EXT-00080-OP_DIST_D_1789916679641",
+      "exec_id": "EXEC_DIST_TRIAL_D_020",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916679641",
+      "permit_digest": "f3e3a082d98ff3dd",
+      "counter": 180,
+      "committed_at": 1789916679.6508017
+    },
+    {
+      "external_id": "EXT-00081-OP_DIST_D_1789916680741",
+      "exec_id": "EXEC_DIST_TRIAL_D_021",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916680741",
+      "permit_digest": "65bf1bfe6dc63f80",
+      "counter": 181,
+      "committed_at": 1789916680.7508671
+    },
+    {
+      "external_id": "EXT-00082-OP_DIST_D_1789916681861",
+      "exec_id": "EXEC_DIST_TRIAL_D_022",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916681861",
+      "permit_digest": "4de5f721e6e5a908",
+      "counter": 182,
+      "committed_at": 1789916681.8743987
+    },
+    {
+      "external_id": "EXT-00083-OP_DIST_D_1789916683516",
+      "exec_id": "EXEC_DIST_TRIAL_D_023",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916683516",
+      "permit_digest": "9d8fcbff33f717a2",
+      "counter": 183,
+      "committed_at": 1789916683.5274932
+    },
+    {
+      "external_id": "EXT-00084-OP_DIST_D_1789916684625",
+      "exec_id": "EXEC_DIST_TRIAL_D_024",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916684625",
+      "permit_digest": "3af8a52e87c4f76d",
+      "counter": 184,
+      "committed_at": 1789916684.6333907
+    },
+    {
+      "external_id": "EXT-00085-OP_DIST_D_1789916685726",
+      "exec_id": "EXEC_DIST_TRIAL_D_025",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916685726",
+      "permit_digest": "dd1d6d7a729829be",
+      "counter": 185,
+      "committed_at": 1789916685.7389054
+    },
+    {
+      "external_id": "EXT-00086-OP_DIST_D_1789916686759",
+      "exec_id": "EXEC_DIST_TRIAL_D_026",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916686759",
+      "permit_digest": "398dd4acfea9d6a9",
+      "counter": 186,
+      "committed_at": 1789916686.7875779
+    },
+    {
+      "external_id": "EXT-00087-OP_DIST_D_1789916687904",
+      "exec_id": "EXEC_DIST_TRIAL_D_027",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916687904",
+      "permit_digest": "f8dbcebf138d2caa",
+      "counter": 187,
+      "committed_at": 1789916687.921825
+    },
+    {
+      "external_id": "EXT-00088-OP_DIST_D_1789916689032",
+      "exec_id": "EXEC_DIST_TRIAL_D_028",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916689032",
+      "permit_digest": "a32eb651cb41dd1a",
+      "counter": 188,
+      "committed_at": 1789916689.0407948
+    },
+    {
+      "external_id": "EXT-00089-OP_DIST_D_1789916690065",
+      "exec_id": "EXEC_DIST_TRIAL_D_029",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916690065",
+      "permit_digest": "2a12fc96438098da",
+      "counter": 189,
+      "committed_at": 1789916690.0737398
+    },
+    {
+      "external_id": "EXT-00090-OP_DIST_D_1789916691228",
+      "exec_id": "EXEC_DIST_TRIAL_D_030",
+      "epoch": 1,
+      "op_id": "OP_DIST_D_1789916691228",
+      "permit_digest": "ad28eb3b5080c3a4",
+      "counter": 190,
+      "committed_at": 1789916691.2377832
+    },
+    {
+      "external_id": "EXT-00091-OP_DIST_C_1789916692980",
+      "exec_id": "EXEC_DIST_TRIAL_C_001",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916692980",
+      "permit_digest": "fa6f45593a02896d",
+      "counter": 191,
+      "committed_at": 1789916693.0145836
+    },
+    {
+      "external_id": "EXT-00092-OP_DIST_C_1789916694037",
+      "exec_id": "EXEC_DIST_TRIAL_C_002",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916694037",
+      "permit_digest": "2ac7d08ad7113b34",
+      "counter": 192,
+      "committed_at": 1789916694.1815777
+    },
+    {
+      "external_id": "EXT-00093-OP_DIST_C_1789916695298",
+      "exec_id": "EXEC_DIST_TRIAL_C_003",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916695298",
+      "permit_digest": "5d5deb073c0a1444",
+      "counter": 193,
+      "committed_at": 1789916695.535993
+    },
+    {
+      "external_id": "EXT-00094-OP_DIST_C_1789916697183",
+      "exec_id": "EXEC_DIST_TRIAL_C_004",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916697183",
+      "permit_digest": "82494af5552b4ab5",
+      "counter": 194,
+      "committed_at": 1789916697.3005085
+    },
+    {
+      "external_id": "EXT-00095-OP_DIST_C_1789916698312",
+      "exec_id": "EXEC_DIST_TRIAL_C_005",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916698312",
+      "permit_digest": "d589bccefa6aa2f3",
+      "counter": 195,
+      "committed_at": 1789916698.4115267
+    },
+    {
+      "external_id": "EXT-00096-OP_DIST_C_1789916700204",
+      "exec_id": "EXEC_DIST_TRIAL_C_006",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916700204",
+      "permit_digest": "ad1eb59a65a4b8fd",
+      "counter": 196,
+      "committed_at": 1789916700.3115506
+    },
+    {
+      "external_id": "EXT-00097-OP_DIST_C_1789916701408",
+      "exec_id": "EXEC_DIST_TRIAL_C_007",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916701408",
+      "permit_digest": "63a6fb0d69aa96c0",
+      "counter": 197,
+      "committed_at": 1789916701.4996192
+    },
+    {
+      "external_id": "EXT-00098-OP_DIST_C_1789916702653",
+      "exec_id": "EXEC_DIST_TRIAL_C_008",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916702653",
+      "permit_digest": "ea3143707b9cd093",
+      "counter": 198,
+      "committed_at": 1789916702.829252
+    },
+    {
+      "external_id": "EXT-00099-OP_DIST_C_1789916704564",
+      "exec_id": "EXEC_DIST_TRIAL_C_009",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916704564",
+      "permit_digest": "cd00aa996d6249c6",
+      "counter": 199,
+      "committed_at": 1789916704.686421
+    },
+    {
+      "external_id": "EXT-00100-OP_DIST_C_1789916705817",
+      "exec_id": "EXEC_DIST_TRIAL_C_010",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916705817",
+      "permit_digest": "8147364d6b49a45d",
+      "counter": 200,
+      "committed_at": 1789916705.9464912
+    },
+    {
+      "external_id": "EXT-00101-OP_DIST_C_1789916707038",
+      "exec_id": "EXEC_DIST_TRIAL_C_011",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916707038",
+      "permit_digest": "9a95e39c78c537bb",
+      "counter": 201,
+      "committed_at": 1789916707.157404
+    },
+    {
+      "external_id": "EXT-00102-OP_DIST_C_1789916708276",
+      "exec_id": "EXEC_DIST_TRIAL_C_012",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916708276",
+      "permit_digest": "703bbeec1338315d",
+      "counter": 202,
+      "committed_at": 1789916708.3833735
+    },
+    {
+      "external_id": "EXT-00103-OP_DIST_C_1789916709512",
+      "exec_id": "EXEC_DIST_TRIAL_C_013",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916709512",
+      "permit_digest": "f46062b9d842d490",
+      "counter": 203,
+      "committed_at": 1789916709.628423
+    },
+    {
+      "external_id": "EXT-00104-OP_DIST_C_1789916710735",
+      "exec_id": "EXEC_DIST_TRIAL_C_014",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916710735",
+      "permit_digest": "9a209104f35ce433",
+      "counter": 204,
+      "committed_at": 1789916710.8207238
+    },
+    {
+      "external_id": "EXT-00105-OP_DIST_C_1789916711840",
+      "exec_id": "EXEC_DIST_TRIAL_C_015",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916711840",
+      "permit_digest": "da910e2658c57e48",
+      "counter": 205,
+      "committed_at": 1789916712.0680609
+    },
+    {
+      "external_id": "EXT-00106-OP_DIST_C_1789916713120",
+      "exec_id": "EXEC_DIST_TRIAL_C_016",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916713120",
+      "permit_digest": "72dfcc317f02fdf2",
+      "counter": 206,
+      "committed_at": 1789916713.1907053
+    },
+    {
+      "external_id": "EXT-00107-OP_DIST_C_1789916714309",
+      "exec_id": "EXEC_DIST_TRIAL_C_017",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916714309",
+      "permit_digest": "5e6e3c2ea2939e91",
+      "counter": 207,
+      "committed_at": 1789916714.4220493
+    },
+    {
+      "external_id": "EXT-00108-OP_DIST_C_1789916715529",
+      "exec_id": "EXEC_DIST_TRIAL_C_018",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916715529",
+      "permit_digest": "2696007e32772a30",
+      "counter": 208,
+      "committed_at": 1789916715.634563
+    },
+    {
+      "external_id": "EXT-00109-OP_DIST_C_1789916716769",
+      "exec_id": "EXEC_DIST_TRIAL_C_019",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916716769",
+      "permit_digest": "c29d79262720a99b",
+      "counter": 209,
+      "committed_at": 1789916716.8672066
+    },
+    {
+      "external_id": "EXT-00110-OP_DIST_C_1789916717966",
+      "exec_id": "EXEC_DIST_TRIAL_C_020",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916717966",
+      "permit_digest": "44f2697768226d6f",
+      "counter": 210,
+      "committed_at": 1789916718.112735
+    },
+    {
+      "external_id": "EXT-00111-OP_DIST_C_1789916719263",
+      "exec_id": "EXEC_DIST_TRIAL_C_021",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916719263",
+      "permit_digest": "bb7bd737a6cdca2d",
+      "counter": 211,
+      "committed_at": 1789916719.405366
+    },
+    {
+      "external_id": "EXT-00112-OP_DIST_C_1789916720444",
+      "exec_id": "EXEC_DIST_TRIAL_C_022",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916720444",
+      "permit_digest": "fc1af64ee9e3e826",
+      "counter": 212,
+      "committed_at": 1789916720.5733125
+    },
+    {
+      "external_id": "EXT-00113-OP_DIST_C_1789916721753",
+      "exec_id": "EXEC_DIST_TRIAL_C_023",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916721753",
+      "permit_digest": "46629706a6387f96",
+      "counter": 213,
+      "committed_at": 1789916721.9104662
+    },
+    {
+      "external_id": "EXT-00114-OP_DIST_C_1789916723076",
+      "exec_id": "EXEC_DIST_TRIAL_C_024",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916723076",
+      "permit_digest": "9e87b83c69c4dc08",
+      "counter": 214,
+      "committed_at": 1789916723.208143
+    },
+    {
+      "external_id": "EXT-00115-OP_DIST_C_1789916724886",
+      "exec_id": "EXEC_DIST_TRIAL_C_025",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916724886",
+      "permit_digest": "8c984c276a2eddcc",
+      "counter": 215,
+      "committed_at": 1789916725.0138206
+    },
+    {
+      "external_id": "EXT-00116-OP_DIST_C_1789916727274",
+      "exec_id": "EXEC_DIST_TRIAL_C_026",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916727274",
+      "permit_digest": "73bc65f77f0fc54a",
+      "counter": 216,
+      "committed_at": 1789916727.4882584
+    },
+    {
+      "external_id": "EXT-00117-OP_DIST_C_1789916728621",
+      "exec_id": "EXEC_DIST_TRIAL_C_027",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916728621",
+      "permit_digest": "9fab076ebb7dab1d",
+      "counter": 217,
+      "committed_at": 1789916728.7249613
+    },
+    {
+      "external_id": "EXT-00118-OP_DIST_C_1789916729836",
+      "exec_id": "EXEC_DIST_TRIAL_C_028",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916729836",
+      "permit_digest": "c8984635d65924d0",
+      "counter": 218,
+      "committed_at": 1789916729.9305766
+    },
+    {
+      "external_id": "EXT-00119-OP_DIST_C_1789916731624",
+      "exec_id": "EXEC_DIST_TRIAL_C_029",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916731624",
+      "permit_digest": "f96f425de72064d9",
+      "counter": 219,
+      "committed_at": 1789916731.7835639
+    },
+    {
+      "external_id": "EXT-00120-OP_DIST_C_1789916732840",
+      "exec_id": "EXEC_DIST_TRIAL_C_030",
+      "epoch": 1,
+      "op_id": "OP_DIST_C_1789916732840",
+      "permit_digest": "8966d9b368679aa1",
+      "counter": 220,
+      "committed_at": 1789916733.0257645
+    },
+    {
+      "external_id": "EXT-00121-OP_RACE_B_1789916734167",
+      "exec_id": "EXEC_RACE_RACE_B_01",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916734167",
+      "permit_digest": "f14d80af70ff87ef",
+      "counter": 221,
+      "committed_at": 1789916735.174214
+    },
+    {
+      "external_id": "EXT-00122-OP_RACE_B_1789916735214",
+      "exec_id": "EXEC_RACE_RACE_B_02",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916735214",
+      "permit_digest": "a220ac5f42467f26",
+      "counter": 222,
+      "committed_at": 1789916736.8836591
+    },
+    {
+      "external_id": "EXT-00123-OP_RACE_B_1789916736929",
+      "exec_id": "EXEC_RACE_RACE_B_03",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916736929",
+      "permit_digest": "a4a6434c9d0d7cde",
+      "counter": 223,
+      "committed_at": 1789916737.9168038
+    },
+    {
+      "external_id": "EXT-00124-OP_RACE_B_1789916737954",
+      "exec_id": "EXEC_RACE_RACE_B_04",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916737954",
+      "permit_digest": "f45701f4f68aa937",
+      "counter": 224,
+      "committed_at": 1789916739.6287253
+    },
+    {
+      "external_id": "EXT-00125-OP_RACE_B_1789916739673",
+      "exec_id": "EXEC_RACE_RACE_B_05",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916739673",
+      "permit_digest": "3ae15d8d2015f618",
+      "counter": 225,
+      "committed_at": 1789916741.3783188
+    },
+    {
+      "external_id": "EXT-00126-OP_RACE_B_1789916741451",
+      "exec_id": "EXEC_RACE_RACE_B_06",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916741451",
+      "permit_digest": "c20f573b2e209a05",
+      "counter": 226,
+      "committed_at": 1789916743.0378342
+    },
+    {
+      "external_id": "EXT-00127-OP_RACE_B_1789916743081",
+      "exec_id": "EXEC_RACE_RACE_B_07",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916743081",
+      "permit_digest": "c4061bc6dc0a8dfc",
+      "counter": 227,
+      "committed_at": 1789916744.684097
+    },
+    {
+      "external_id": "EXT-00128-OP_RACE_B_1789916744750",
+      "exec_id": "EXEC_RACE_RACE_B_08",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916744750",
+      "permit_digest": "06f1b4404fcef571",
+      "counter": 228,
+      "committed_at": 1789916746.4388177
+    },
+    {
+      "external_id": "EXT-00129-OP_RACE_B_1789916746507",
+      "exec_id": "EXEC_RACE_RACE_B_09",
+      "epoch": 1,
+      "op_id": "OP_RACE_B_1789916746507",
+      "permit_digest": "e2d7c250d4c5e9df",
+      "counter": 229,
+      "committed_at": 1789916748.1878865
+    },
+    {
+      "external_id": "EXT-00130-OP_RACE_D_1789916748265",
+      "exec_id": "EXEC_RACE_RACE_D_01",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916748265",
+      "permit_digest": "463487d8449c3642",
+      "counter": 230,
+      "committed_at": 1789916748.28526
+    },
+    {
+      "external_id": "EXT-00131-OP_RACE_D_1789916749795",
+      "exec_id": "EXEC_RACE_RACE_D_02",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916749795",
+      "permit_digest": "bf225d91f942a1f0",
+      "counter": 231,
+      "committed_at": 1789916749.8339047
+    },
+    {
+      "external_id": "EXT-00132-OP_RACE_D_1789916751004",
+      "exec_id": "EXEC_RACE_RACE_D_03",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916751004",
+      "permit_digest": "caea6671e198722f",
+      "counter": 232,
+      "committed_at": 1789916751.0177152
+    },
+    {
+      "external_id": "EXT-00133-OP_RACE_D_1789916752075",
+      "exec_id": "EXEC_RACE_RACE_D_04",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916752075",
+      "permit_digest": "acccd5743dfab14b",
+      "counter": 233,
+      "committed_at": 1789916752.097025
+    },
+    {
+      "external_id": "EXT-00134-OP_RACE_D_1789916753820",
+      "exec_id": "EXEC_RACE_RACE_D_05",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916753820",
+      "permit_digest": "7585e4feb026c751",
+      "counter": 234,
+      "committed_at": 1789916753.8287659
+    },
+    {
+      "external_id": "EXT-00135-OP_RACE_D_1789916755526",
+      "exec_id": "EXEC_RACE_RACE_D_06",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916755526",
+      "permit_digest": "ba3b150a983c22d8",
+      "counter": 235,
+      "committed_at": 1789916755.5338838
+    },
+    {
+      "external_id": "EXT-00136-OP_RACE_D_1789916756646",
+      "exec_id": "EXEC_RACE_RACE_D_07",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916756646",
+      "permit_digest": "c9a75eb87755894d",
+      "counter": 236,
+      "committed_at": 1789916756.6827493
+    },
+    {
+      "external_id": "EXT-00137-OP_RACE_D_1789916757791",
+      "exec_id": "EXEC_RACE_RACE_D_08",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916757791",
+      "permit_digest": "e44c5bf49dc756ea",
+      "counter": 237,
+      "committed_at": 1789916757.8044527
+    },
+    {
+      "external_id": "EXT-00138-OP_RACE_D_1789916759617",
+      "exec_id": "EXEC_RACE_RACE_D_09",
+      "epoch": 1,
+      "op_id": "OP_RACE_D_1789916759617",
+      "permit_digest": "7c885835d79784b1",
+      "counter": 238,
+      "committed_at": 1789916759.627459
+    },
+    {
+      "external_id": "EXT-00139-OP_EPISTEMIC_MARS_1789919546066",
+      "exec_id": "LINEAGE_ALPHA_EPISTEMIC_001",
+      "epoch": 1,
+      "op_id": "OP_EPISTEMIC_MARS_1789919546066",
+      "permit_digest": "745965c414974432",
+      "counter": 239,
+      "committed_at": 1789919546.422835
+    },
+    {
+      "external_id": "EXT-00140-OP_ATTACK_UNFINISHED_1789921122444",
+      "exec_id": "LINEAGE-RESURRECTION-SHIELD-001",
+      "epoch": 2,
+      "op_id": "OP_ATTACK_UNFINISHED_1789921122444",
+      "permit_digest": "e818c56887ba3f20",
+      "counter": 240,
+      "committed_at": 1789921122.4718895
+    }
+  ]
+}

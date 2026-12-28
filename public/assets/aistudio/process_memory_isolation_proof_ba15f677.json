@@ -1,0 +1,41 @@
+{
+  "benchmark": "PROCESS-LEVEL SPECULATIVE MEMORY ISOLATION",
+  "total_branches_spawned": 5,
+  "isolation_model": "OS-Level Virtual Memory Page Table Separation (No Shared Address Space)",
+  "annihilation_duration_us": 24317.3,
+  "winner_pid": 5712,
+  "discarded_pids": [
+    25640,
+    28244,
+    25864,
+    20840
+  ],
+  "adversarial_probes": [
+    {
+      "pid": 25640,
+      "accessible": false,
+      "exit_code": 65536,
+      "status": "TERMINATED"
+    },
+    {
+      "pid": 28244,
+      "accessible": false,
+      "exit_code": 65536,
+      "status": "TERMINATED"
+    },
+    {
+      "pid": 25864,
+      "accessible": false,
+      "exit_code": 65536,
+      "status": "TERMINATED"
+    },
+    {
+      "pid": 20840,
+      "accessible": false,
+      "exit_code": 65536,
+      "status": "TERMINATED"
+    }
+  ],
+  "residual_memory_leaks": 0,
+  "verdict": "HARD_MEMORY_ISOLATION_VERIFIED_E4"
+}

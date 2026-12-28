@@ -1,0 +1,275 @@
+Day-1 Gravity V3+V4 Unified Master Blueprint: Sealed Architecture, Hardware Tolerance Fixes, and Interface Specification
+
+Modern systems engineering faces a structural choice between optimizing for rapid, disposable discovery and engineering a foundation capable of autonomous, unattended operation. Conventional software stacks accumulate twenty layers of implicit drivers, unmanaged memory buffers, and garbage-collected runtimes—"mastic" that burns CPU cycles and creates hidden failure modes under load. Attempting to retrofit determinism and multi-tenant isolation onto an already-occupied system mirrors a live seismic retrofit: slow, invasive, and fragile.
+
+This master blueprint locks down a "Day-1 Gravity" architecture for the V3+V4 Unified Virtual GPU. It unites the five-codebase compute and memory fabric (vchip, virtualdb, mini, raftslab, and skies-by-veklom) with explicit SR-IOV hardware virtualization, verifiable asynchronous compilation, non-matmul co-design, and multi-tier heterogeneous scheduling. Crucially, it seals three physical hardware tolerance gaps identified during pre-pour fire inspection—moving the hot data path out of garbage-collected TypeScript into a native compiled core, backing software cache coloring with pinned HugePages and Intel Cache Allocation Technology (CAT), and splitting governor.ts into a deterministic Fast Lane and an Attested/Speculative Lane—so the core spine runs autonomously while the surface layer remains freely iterable.
+
+1. The Day-1 Gravity Architecture: Immutable Spine, Replaceable Surface
+
+The central design principle of this blueprint is strict structural separation between the autonomous compute-and-memory spine and the user-facing control surface. Computing advances through hybridization rather than wholesale replacement of CMOS, a reality formalized by the CLEAR figure-of-merit (Capability divided by the product of Latency, Energy, Amount, and Economic Resistance). Rather than trying to out-muscle a discrete GPU with pure-software emulation, the V3+V4 Unified fabric treats the host machine as a deterministic, sub-20 µs control, memory, and micro-kernel plane that routes heavy matrix, graphics, and distributed workloads to specialized silicon.
+
+To ensure that iterating on user-facing workflows never destabilizes the underlying engine, the architecture is divided into four strictly bounded layers. Layers 1 through 3 form the immutable seismic spine enforced by compile-time contracts and hardware memory boundaries, while Layer 4 acts as a disposable UX and telemetry surface that can be redesigned weekly without touching the foundation.
+
+Architectural Layer	Subsystems & Modules	Structural Responsibility	Mutability & Isolation Boundary
+Layer 1: Memory & Durability Spine	virtualdb (sourceStore, delta, overlay, sqlEngine) + realitySink WAL	Zero-copy tensor storage, physical cache coloring, non-destructive delta overlays, and append-only persistence.	Immutable Core: Native compiled (Rust/C++/Zig) over pinned HugePages/CAT; no direct in-place mutation.
+Layer 2: Execution & Verification Engine	vchip (siliconEngine, cappoEngine, multiverseEngine, falsificationSuite) + SR-IOV / virtio-gpu	Verifiable vISA lowering, AVX-512/AVX2 SPMD gangs, bounded speculation, invariant auditing, and hardware offload.	Immutable Core: Native hot path communicating via zero-copy aref<T> shared-memory ring buffers.
+Layer 3: Autonomous Governor & Bus	raftslab (governor.ts, busStateMachine.ts, webmcp.ts, seedCommunity.ts)	Abstraction-boundary cost routing, two-lane dispatch, Dark Silicon thermal gating, and distributed consensus.	Control Plane: TypeScript/Node ABI wrapper enforcing strict shape, memory, and latency contracts.
+Layer 4: Surface & Telemetry Plane	mini (LlmContextIndexerTab.tsx, SovereignStorageStudioTab.tsx) + skies-by-veklom	Encrypted user vaults, Model Context Protocol (MCP) ingestion, spatial visualization, and CLI control.	Replaceable Surface: Iterated freely; interacts with Layers 1–3 solely through webmcp.ts and governor.ts.
+
+Separating Layer 4 from Layers 1–3 guarantees that surface-level changes to agent workflows, dashboards, or MCP bridges cannot introduce memory corruption, cache-line thrashing, or thermal throttling inside the execution engine.
+
+2. Physical Compute Limits, Asymmetric Scaling, and Virtualization Guardrails
+
+Software cannot generate raw computational throughput beyond the physical laws governing the underlying silicon. Every scheduling, memory, and offload rule in this blueprint is anchored to three physical constraints established in the semiconductor literature and verified against modern hardware baselines.
+
+Thermodynamic, Scaling, and Interconnect Ceilings
+
+Dynamic CMOS power dissipation scales linearly with switching activity factor \alpha, load capacitance C, clock frequency f, and quadratically with supply voltage V:
+
+P_{\text{dynamic}} = \alpha \cdot C \cdot V^2 \cdot f
+
+Because gate-oxide quantum tunneling halted voltage scaling below sub-micron nodes, single-core frequencies hit a thermal wall near 4 GHz. Under fixed Thermal Design Power (TDP) envelopes, modern processors must keep 50% to 99% of their transistors unpowered ("dark") or throttled ("dim") at any instant. Unbounded speculative forking inflates \alpha, driving the chip into thermal throttling and collapsing sustained throughput past four concurrent warps.
+
+Simultaneously, Landauer's Principle imposes an absolute room-temperature (T = 300\text{ K}) thermodynamic floor of E_{\min} = k_B T \ln(2) \approx 2.85 \times 10^{-21}\text{ J} per irreversible bit erasure, while the Heisenberg energy-time relation (\Delta t \cdot \Delta E \ge \hbar) forces faster transitions to dissipate exponentially more energy. Most critically, the interconnect wall dominates system energy: driving signals across metal wires costs roughly 10^{-19}\text{ J/bit/nm}, meaning 50% to 80% of total chip power is consumed moving data rather than computing on it. Reading 10^{15} bits across a 3 cm trace from off-chip VRAM dissipates nearly 3,000 J.
+
+Asymmetric Non-Matmul Bottlenecks and Chiplet NUMA
+
+Even on frontier datacenter GPUs, hardware scaling has become sharply asymmetric. On NVIDIA Blackwell (B200 / SM100), dense BF16 Tensor Core throughput doubles from 4096 to 8192 ops/cycle/SM (2.25 PFLOPS peak), yet auxiliary non-matrix units remain flat: the Special Function Unit (MUFU.EX2 exponential) stays fixed at 16 ops/cycle/SM (1.0x), and Shared Memory (SMEM) interconnect bandwidth remains at 128 bytes/cycle/SM (1.0x). On canonical 128 \times 128 \times 128 attention tiles, non-matmul paths—specifically 1024 SFU cycles in forward passes and 3328 SMEM cycles in backward passes—exceed matrix multiplication latency by 25% to 60%.
+
+Furthermore, reticle limits force large GPUs to disaggregate into micro-GPU (uGPU) chiplets with private L2 partitions. Cache-line replication across chiplets shrinks effective L2 capacity, causing a -20.7% slowdown on spatial vision workloads (ResNet-50), a -24.0% slowdown (+86.46% global L2 MPKI) on irregular graph analytics (Minimum Spanning Tree), and a 17.0%–20.4% L2 miss energy tax on LLM prefill. These hardware realities confirm why irregular, branching, and locality-sensitive workloads belong on the host CPU's cache-colored memory fabric rather than being blindly pushed over PCIe.
+
+Virtualization Security and Profiling Guardrails
+
+For workloads that genuinely require physical GPU acceleration—such as fixed-function 3D rasterization or dense >6.6 MB matrix blocks—the offload layer must avoid insecure or deprecated virtualization paths. On the target 11th Gen Intel Xe (Gen12+) platform, legacy software-mediated GVT-g (which ended with Intel Gen9) is replaced by hardware Single Root I/O Virtualization (SR-IOV). SR-IOV partitions the GPU into isolated Virtual Functions without hypervisor trap-and-emulate intercepts, achieving ~97% native performance (versus ~80%–90% for mediated mdev and 95%–97% for exclusive passthrough) while supporting live migration.
+
+Inter-VM graphics and compute transport routes through virtio-gpu backed by rutabaga_gfx and virglrenderer for zero-copy frame passes, avoiding API forwarding (such as VMware vSGA) that exposes host OpenGL/Vulkan shader compilers to untrusted guest input. Where consumer NVIDIA cards must be partitioned, GVM/Mdev-GPU enables custom mdev profiles via YAML/JSON; conversely, consumer AMD GPUs (Vega 10 through Navi 31 / RX 7000) lack public SR-IOV drivers and suffer persistent PCI bus reset bugs that can force a full host cold reboot on VM failure, making them unsuitable for unattended multi-tenant deployment. Finally, because hypervisor layers (mdev and virtio-gpu) mask low-level hardware performance counters, FlashGPU-sim (equipped with a Triton IR extraction frontend) provides cycle-accurate profiling of TMA, mbarrier, tcgen05, and DSM primitives at 5.24% MAPE (7.86x multi-threaded speedup).
+
+3. Sealing the Three Fire-Inspection Tolerance Gaps
+
+Pre-pour inspection of the four-layer split exposed three physical cavities between an idealized TypeScript specification and real host hardware. Sealing all three up front is mandatory to sustain a 12 µs cold launch, 46.8 GB/s DDR4-3200 saturation, and 99.2% multi-tenant SLO attainment without jitter.
+
+Tolerance Gap	Physical Failure Mode Under Load	Sealed Day-1 Engineering Fix	Target Performance & SLO Guarantee
+1. .ts vs. Bare-Metal Hot Path	V8/Node/Bun garbage collection pauses (500 µs–5 ms) and lack of direct AVX-512 register control shatter a 12 µs latency budget.	Push sourceStore, delta, cappoEngine, and cryptoAttestation into a native compiled core (Rust/C++/Zig); keep .ts strictly as Layer 3–4 control/ABI over a zero-copy aref<T> shared-memory ring buffer.	Eliminates GC jitter on the hot path; preserves 11.1–12 µs launch and 0.54–0.58 TFLOPS SIMD throughput.
+2. Virtual-to-Physical Memory Cavity	Standard 4 KB OS MMU paging maps contiguous virtual addresses to random physical frames, breaking software cache coloring across tenants.	Back sourceStore arenas with pinned 2 MB or 1 GB HugePages and enforce Intel CAT (Cache Allocation Technology) L3 bitmasks via OS/hypervisor policy.	Guarantees physical L3 cache-set isolation, holding 46.8 GB/s (91.4% bus saturation) and 99.2% SLO.
+3. Inline Verification Tax on Fast Path	Running streaming AES-GCM-256 attestation, multiverseEngine forks, and falsificationSuite checks on every read chokes sub-20 µs calls.	Split governor.ts into a Fast Lane (Deterministic) (pre-verified, cache-pinned, hardware-isolated) and an Attested / Speculative Lane (untrusted webmcp inputs, mutations, WAL + falsification).	Keeps internal micro-kernels at 11.1–12 µs while isolating untrusted mutations behind full cryptographic gating.
+
+Seal 1: Native Hot Path (Rust/C++/Zig) and Zero-Copy .ts Control Plane
+
+TypeScript is retained strictly for Layer 3 orchestration (governor.ts, busStateMachine.ts, webmcp.ts) and Layer 4 surface tooling (mini, skies-by-veklom), where developer iteration speed matters and microsecond GC pauses are harmless. All Layer 1 memory engines (sourceStore, delta, overlay, realitySink) and Layer 2 execution engines (siliconEngine lowering backend, cappoEngine AVX-512/AVX2 gangs, multiverseEngine, cryptoAttestation, falsificationSuite) compile to native machine code (Rust pairs directly with rutabaga_gfx, while C++ integrates seamlessly with Prima.cpp and Vulkan). The TypeScript control plane never touches raw tensor bytes; it dispatches descriptors across a lock-free shared-memory ring buffer.
+
+Seal 2: Physical Cache Coloring via Pinned HugePages and Intel CAT
+
+The software cache-coloring address mapping in delta:
+
+A_{\text{phys}} = (V_{\text{off}} \times S_{\text{stride}}) + (C_k \cdot S_{\text{color\_step}}) + \text{Base}_{\text{addr}}
+
+only holds if virtual offsets V_{\text{off}} map monotonically to physical DRAM banks and L3 cache slices. Backing sourceStore arenas with pinned 2 MB (or 1 GB) HugePages eliminates 4 KB page-table scatter within each page boundary, while Intel CAT bitmasks partition L3 cache ways across concurrent tenant leases C_k at the hardware controller level.
+
+Seal 3: Two-Lane Dispatch in governor.ts
+
+To prevent verification overhead from sabotaging low-latency control loops, governor.ts routes every incoming KernelDispatchRequest into one of two explicit lanes:
+
+1. Fast Lane (Deterministic): Reserved for pre-verified, read-only or cache-pinned deterministic kernels running on trusted internal tensors. Execution bypasses per-read software AES-GCM-256 loops and speculative multiverseEngine forking, relying instead on HugePage/CAT memory isolation and SR-IOV hardware boundaries to hit 11.1–12 µs cold-launch budgets.
+2. Attested / Speculative Lane: Mandatory for all state mutations, untrusted external payloads arriving through webmcp.ts, and low-confidence speculative branches in multiverseEngine. Payloads undergo streaming AES-GCM-256 verification (cryptoAttestation), write to isolated realitySink WAL buffers, and must pass falsificationSuite invariant checks before overlay performs an atomic pointer swap.
+
+4. Complete Five-Codebase Subsystem Integration Matrix
+
+Modeled against an 11th Gen Intel Core i5 host (Tiger Lake, 4 physical cores / 8 logical threads, AVX-512/AVX2/VNNI, 16 GB dual-channel DDR4-3200 at 51.2 GB/s peak) paired with Intel Xe SR-IOV offload, the table below defines every component across the native hot path, the TypeScript control plane, and the hardware/virtualization layers.
+
+Codebase / Layer	Module & Implementation Target	Runtime Domain	Microarchitectural Role & Performance Impact
+virtualdb (Layer 1)	sourceStore, delta, overlay, sqlEngine	Native (Rust/C++) over HugePages + CAT	Zero-copy base tensor arenas, physical L3 cache-color stride mapping (46.8 GB/s), 1D linearized LUTs, and non-destructive delta pointer swaps.
+virtualdb (Layer 1)	cryptoAttestation	Native (AES-NI / VAES)	Streaming AES-GCM-256 verification overlapped inside memory pre-fetch cycles on the Attested Lane.
+vchip (Layer 2)	cappoEngine	Native (AVX-512 / AVX2 / VNNI)	ISPC-style 32-thread SPMD-on-SIMD gangs (0.54–0.58 TFLOPS FP32, 2.15 TOPS INT8) with L1/L2-resident execution masks M_e.
+vchip (Layer 2)	siliconEngine	Native + Offline Compiler	Tawa aref<T> ring-buffer lowering, Twill \mathbb{Z}\text{LP}/SMT scheduling, CAKE IR/Teal verification, Sollya FMA polynomials, and UE5M3 FP4 scaling.
+vchip (Layer 2)	multiverseEngine, realitySink, falsificationSuite	Native (Attested Lane)	Thermal-gated causal forks, append-only WAL frame persistence, and pre-commit invariant auditing.
+Offload & Profiling	Intel SR-IOV + virtio-gpu (rutabaga_gfx) + Vulkan + FlashGPU-sim	Hardware / Hypervisor	~97% native GPU offload without API-forwarding risk; FlashGPU-sim models TMA/mbarrier/tcgen05 at 5.24% MAPE.
+raftslab (Layer 3)	governor.ts, busStateMachine.ts, webmcp.ts, seedCommunity.ts	TypeScript Control Plane	Two-lane dispatch, abstraction-boundary cost routing, Weave/UniEP & MegaFlux MoE scheduling, Prima.cpp/Halda cluster placement, and WebMCP contracts.
+mini & skies-by-veklom (Layer 4)	LlmContextIndexerTab.tsx, SovereignStorageStudioTab.tsx, SpatialFabricView.tsx, veklomCliRuntime.ts	TypeScript / React Surface	Encrypted user vaults, MCP context ingestion, real-time spatial fabric telemetry, and CLI orchestration.
+
+5. Compiler, Verification, and Non-Matmul Precision Pipeline
+
+To eliminate brittle manual kernel tuning across heterogeneous CPU, GPU, and future Beyond-CMOS backends, siliconEngine unifies four compiler and numerical mechanisms into a single automated pipeline.
+
+Tawa aref<T> Pipelining and Blackwell TMEM Accumulator Isolation
+
+Borrowing directly from Tawa's asynchronous reference (aref<T>) MLIR abstraction and Blackwell's tcgen05/TMEM 3-stage pipeline, siliconEngine decouples data movement from arithmetic via typed one-slot communication channels backed by empty (E) and full (F) barrier flags:
+
+1. put(a, v) (Producer): virtualdb or DMA prefetch threads wait for E = 1, load the cache-colored tile v, and flip F = 1, E = 0 with release ordering.
+2. get(a) (Consumer): Native cappoEngine SIMD gangs or SR-IOV workers wait for F = 1, borrow the slot (F = 0, E = 0), and execute compute.
+3. consumed(a) (Release): Workers signal completion, restoring E = 1 with an iteration-parity bit to prevent circular-wait deadlocks across cyclic ring buffers of depth D.
+
+Mirroring Blackwell's separation of 256 KB/SM Tensor Memory (TMEM) accumulators from general-purpose registers, siliconEngine pins intermediate accumulators inside dedicated L3-colored virtualdb scratchpads so SIMD registers never spill during concurrent softmax or epilogue passes.
+
+Twill Mathematical Scheduling and CAKE IR / Teal Verification
+
+Rather than relying on heuristic scheduling, siliconEngine applies Twill-style \mathbb{Z}\text{LP} + SMT constraint solving, encoding loop dependence graphs, register budgets, cache-color leases, and barrier latencies into formal bounds—rediscovering optimal schedules within 1%–2% of hand-tuned FlashAttention-3/4 baselines in 19 to 28 seconds.
+
+For cross-target safety, siliconEngine pairs CAKE IR (treating memory allocations and synchronization barriers as first-class compiler resources) with Teal's instruction-centric lifting. Teal models both the target hardware dialect (AVX-512, Blackwell tcgen05, AMD v_mfma, Arm SME, or future PIM/sMTJ macros) and the execution schedule as programmable inputs, using an SMT solver to statically verify tensor bounds, layout compatibility, and value preservation (0.93x–1.36x vendor library speedups and up to 1.94x native FP64 via Ozaki-II INT8 emulation).
+
+Non-Matmul SFU Emulation and UE5M3 FP4 Stability
+
+To prevent non-matrix operations and sub-byte quantization from bottlenecking execution, siliconEngine embeds two hardware-aware numerical strategies:
+
+* Sollya FMA Polynomials & Direct-P / Causal Reconstruction: To bypass MUFU.EX2 (16 ops/cycle/SM) stalls during online softmax, 2^x is evaluated on underutilized FMA units via Cody-Waite range reduction (x = n + f, f \in [-0.5, 0.5]) and a 3rd-degree minimax polynomial (2^f \approx p_0 + f(p_1 + f(p_2 + f p_3)) with p_0=1.0, p_1=0.6931471806, p_2=0.2402265070, p_3=0.0555041086), paired with conditional rescaling that removes ~90% of redundant scaling instructions. Non-causal FP4 inference uses Direct-P (2.13x over BF16 on GB200), while causal training reconstructs activations on the fly with FP8 gradients (1.14x end-to-end speedup without divergence).
+* UE5M3 Unsigned Block Scaling: Standard MXFP4 (E2M1 payload, max magnitude 6.0) diverges on backward gradient passes. Replacing signed E4M3 block scales (448.0 cap) with unsigned UE5M3 ([0, 5, 3]) expands the maximum encodable scale to U_{\max} = 1.875 \times 2^{15} = 61,440, delivering 137x growth headroom at target T=448. Combined with D=50 periodic sample-and-hold tensor scaling and selective stochastic rounding on upstream gradients (dY), UE5M3 removes Randomized Hadamard Transforms and BF16 layer exemptions, boosting model-body token throughput by 21.2%.
+
+6. Multi-Tier Runtime Governance and Unified Simulation Validation
+
+Inside Layer 3, governor.ts operates as an abstraction-boundary accountant across four execution tiers, selecting the lowest-cost lane and physical substrate from live telemetry.
+
+Tier 1: Local Crossover, Dark Silicon Idling, and 1D Linearization
+
+For single-host execution, governor.ts weighs native CPU SIMD (11.1–12 µs launch, 0.58 TFLOPS tuned peak, 46.8 GB/s DDR4) against SR-IOV Vulkan offload (1,200 µs PCIe/driver tax, ~2.89 TFLOPS effective at 97% native). Hardware offload is triggered only when the abstraction-boundary cost inequality is satisfied or when fixed-function graphics pipelines are required:
+
+\frac{\text{Bytes} \times \text{AI}}{0.58\text{ TFLOPS}} > 1{,}200\text{ }\mu\text{s} + \frac{\text{Bytes} \times \text{AI}}{2.89\text{ TFLOPS}} \quad \text{OR} \quad \text{Thermal Headroom} < 20\%
+
+This boundary corresponds to 6.6 MB for dense 128 FLOP/Byte tensors and 26.6 MB for 32 FLOP/Byte attention. When thermal headroom falls below 20%, governor.ts enforces Dark Silicon discipline by intentionally idling unused cores rather than spawning speculative branches. For streaming DSP/SDR kernels, 1D linearized lookup tables and single-cycle fmaxf/fminf saturation clipping compress 6G OTFS-NCC Real-Time Factor from 4.37 (CPU) / 1.60 (naive GPU) down to 0.89.
+
+Tiers 2–4: Intranode MoE (Weave/MegaFlux), Long-Context (DOPS), and Consumer Clusters (Prima.cpp/Halda)
+
+Across multi-GPU and distributed nodes, governor.ts scales through three specialized schedulers:
+
+* Intranode MoE & Collective Overlap (Weave/UniEP + MegaFlux): Eliminates static SM tail stalls (where 108 of 132 SMs sit idle behind 24 NCCL SMs) by solving c^* = \arg\min_c \max(t_{\text{comm}}(c), t_{\text{comp}}(c)) per layer and stealing communication bubbles for pending GEMM tiles—lifting active SM utilization from 25.3%–47.4% to 91.3% (2.89x MoE-layer speedup, 1.33x end-to-end). Under routing skew, MegaFlux pipelines on-device expert replication, hiding 56%–76% of forward replica transfers and 91%–100% of backward reductions (1.45x forward / 1.28x backward geomean).
+* Long-Context NPU-PIM (LongSight + DOPS): Offloads sparse KV filtering to near-bank memory (-90.6% inter-device bandwidth) and applies DOPS Bifocal DAG scheduling with a Weight Layout Arbiter (1.20x–2.23x speedup over static disaggregation).
+* Consumer Home Clusters (Prima.cpp PRP + Halda): Overlaps mmap disk loading, Wi-Fi/Ethernet ring transfers, and compute while dropping 0–1-layer bottleneck nodes—holding host RAM pressure below 6%, running 70B models at 674 ms/token (442 ms/token speculative) vs. 10,120 ms/token in llama.cpp, hitting 26 tokens/s on 32B models, and cutting inference energy by 57%–90%.
+
+Unified Simulation Validation Across All Seven Workloads
+
+The simulation matrix below summarizes modeled performance across seven representative workloads, comparing the V3 Baseline, Previous Unified (pre-final research), Ultimate Unified (buildable today with all seals), and Full Physical V4 (Beyond-CMOS silicon).
+
+Workload Profile	V3 Baseline (1.0x)	Prev. Unified Speedup / Energy	Ultimate Unified (Today) Speedup / Energy	Full V4 (Beyond-CMOS) Speedup / Energy	Primary Architectural Driver
+70B Home Cluster (Prima.cpp PRP + Halda)	1.00x / 100%	1.00x / 100%	15.01x / 19%	15.01x / 19%	Eliminates mmap page-fault thrashing (10,120 \rightarrow 674 ms/tok); cuts total energy ~81%.
+MoE Skewed Layer (Weave + MegaFlux)	1.00x / 100%	1.15x / 88%	2.89x / 46%	3.15x / 36%	Runtime SM role-switching (91.3% SM Active) + pipelined expert replication.
+AI Agent Loop (800 micro + 20 heavy)	1.00x / 100%	1.86x / 54%	2.15x / 48%	4.22x / 24%	Fast Lane 12 µs micro-calls + SR-IOV + FMA polynomial + UE5M3; V4 adds PiM/CSA.
+Attention Prefill (FA4 FMA + UE5M3)	1.00x / 100%	1.35x / 72%	1.92x / 58%	2.45x / 38%	Breaks MUFU.EX2 wall via Sollya FMA polynomials + +21.2% UE5M3 throughput.
+Real-Time 6G SDR (112x64 OTFS)	1.00x / 100%	1.80x / 56%	1.80x / 56%	2.05x / 42%	1D LUTs (3.85x) + fmaxf/fminf clipping (1.90x) achieve RTF = 0.89.
+Long-Context Decode (DOPS vs. LongSight)	1.00x / 100%	1.29x / 76%	1.54x / 64%	2.75x / 28%	DOPS Bifocal + WLA in Unified; LongSight / UPMEM PIM in V4 (-90.6% KV BW).
+Strict SQL / Exact FP64 (256 KB)	1.00x / 100%	1.18x / 86%	1.18x / 86%	1.18x / 86%	Exact deterministic CMOS floor; Teal/Tawa + virtualdb hit ceiling today.
+
+7. Non-Negotiable Core Invariants and Day-1 Implementation Order
+
+To guarantee unattended autonomy across Projects #1 through #N, Layers 1–3 enforce four structural invariants at every runtime boundary:
+
+1. No In-Place Mutation: Native kernels in cappoEngine never mutate sourceStore arenas directly; every write stages as a non-destructive delta in overlay backed by an append-only realitySink WAL record.
+2. Gate Before Commit: On the Attested/Speculative Lane, overlay is barred from executing an atomic pointer swap until falsificationSuite clears state invariant and divergence checks.
+3. Strict Cache-Color Isolation: governor.ts queues or rejects any new tenant/kernel that cannot acquire a non-conflicting HugePage/CAT CacheColorLease (C_k) or an isolated SR-IOV Virtual Function—preserving the 99.2% multi-tenant SLO.
+4. Bounded Latency & Memory Contracts: External webmcp.ts requests must declare explicit byte sizes, arithmetic intensity, memory bounds, and lane eligibility before governor.ts admits them to the aref<T> ring buffer.
+
+Day-1 Build Sequence
+
+Pour the concrete from the bottom up so every upper layer rests on verified physical invariants:
+
+1. Step 1 — Layer 1 Memory Spine (Native): Implement sourceStore over pinned 2 MB/1 GB HugePages + Intel CAT masks, delta physical stride mapping, overlay atomic pointer swaps, and realitySink WAL.
+2. Step 2 — Layer 2 Native Execution & SR-IOV Hook: Implement cappoEngine AVX-512/AVX2 gangs, aref<T> shared-memory ring buffers, cryptoAttestation (AES-NI/VAES) + falsificationSuite, and the Vulkan/SR-IOV/rutabaga_gfx offload bridge.
+3. Step 3 — Layer 3 Governor & Bus (raftslab): Implement governor.ts two-lane dispatch, abstraction-boundary cost routing, thermal idling, busStateMachine.ts, and webmcp.ts contract validation.
+4. Step 4 — Layer 4 Surface (mini + skies-by-veklom): Snap on MCP context ingestion, encrypted vaults, and SpatialFabricView.tsx telemetry last.
+
+8. Buildable Day-1 Interface Contracts (TypeScript Control Plane & Native aref<T> ABI)
+
+The following interface specification defines the exact boundary between the Layer 3 TypeScript control plane (governor.ts / webmcp.ts) and the Layer 1–2 native compiled core (virtualdb / vchip). All tensor payloads remain inside HugePage-backed native memory; only fixed-size descriptors cross the FFI / shared-memory ring boundary.
+
+/**
+ * Layer 3 <-> Layer 1/2 Shared-Memory ABI Contract
+ * Zero-copy descriptor passed across the lock-free aref<T> ring buffer.
+ */
+
+export type ExecutionLane = 'FAST_DETERMINISTIC' | 'ATTESTED_SPECULATIVE';
+
+export type BackendTarget =
+  | 'CPU_SIMD_AVX512'
+  | 'CPU_SIMD_AVX2'
+  | 'GPU_SRIOV_VULKAN'
+  | 'CLUSTER_PRIMA_PRP'
+  | 'PHASE2_PIM_CIM'     // Future Phase 2 hook
+  | 'PHASE2_PBIT_SMTJ';  // Future Phase 2 hook
+
+export type PrecisionDialect = 'FP64' | 'FP32' | 'BF16' | 'FP8_E4M3' | 'FP4_UE5M3';
+
+/**
+ * Physical L3 cache-color and HugePage arena lease issued by governor.ts
+ * and enforced by native virtualdb/delta + Intel CAT.
+ */
+export interface CacheColorLease {
+  readonly leaseId: string;
+  readonly tenantId: string;
+  readonly cacheColorId: number;       // C_k index mapped to Intel CAT L3 way bitmask
+  readonly catWayMask: number;         // Hardware L3 CAT bitmask (e.g., 0x0F)
+  readonly hugePageArenaId: number;    // Handle to pinned 2MB / 1GB physical arena
+  readonly basePhysOffset: bigint;     // Aligned Base_addr inside pinned arena
+  readonly maxBytes: number;           // Hard capacity ceiling (e.g., < 6% RAM pressure)
+  readonly sriovVfIndex?: number;      // Assigned Intel Xe+ SR-IOV VF if offloaded
+}
+
+/**
+ * Bounded contract required at webmcp.ts / Layer 3 admission.
+ */
+export interface KernelDispatchRequest {
+  readonly requestId: string;
+  readonly kernelId: string;
+  readonly trustedOrigin: boolean;     // False for external WebMCP payloads
+  readonly mutatesState: boolean;      // True forces Attested/Speculative Lane
+  readonly requiresExactFp64: boolean; // True bars approximate/analog backends
+  readonly payloadBytes: number;
+  readonly arithmeticIntensity: number; // FLOP / Byte
+  readonly precision: PrecisionDialect;
+  readonly lease: CacheColorLease;
+  readonly deadlineUs: number;         // Hard SLO latency budget (e.g., 12 us Fast Lane)
+}
+
+/**
+ * Output of governor.ts abstraction-boundary accounting and two-lane routing.
+ */
+export interface GovernorDecision {
+  readonly requestId: string;
+  readonly lane: ExecutionLane;
+  readonly target: BackendTarget;
+  readonly enableSpeculation: boolean; // False when thermalHeadroomPct < 20
+  readonly idleCoreMask: number;       // Dark Silicon intentional core-idling bitmask
+  readonly ringDepthD: number;         // Tawa aref<T> cyclic ring depth
+  readonly estimatedLatencyUs: number;
+  readonly reasonCode:
+    | 'FAST_LANE_CACHE_PINNED'
+    | 'OFFLOAD_ABOVE_BOUNDARY_CROSSOVER'
+    | 'THERMAL_HEADROOM_IDLING'
+    | 'ATTESTED_UNTRUSTED_OR_MUTATION';
+}
+
+/**
+ * Fixed 64-byte cache-line-aligned slot in shared memory (aref<T> contract).
+ * Accessed atomically by TypeScript (SharedArrayBuffer / N-API) and Native Core.
+ */
+export interface ArefRingSlot {
+  emptyFlag: 0 | 1;          // E: 1 when producer may write
+  fullFlag: 0 | 1;           // F: 1 when consumer may borrow (F=0, E=0 while borrowed)
+  iterationParity: 0 | 1;    // Prevents circular-wait deadlock across ring wraps
+  laneCode: 0 | 1;           // 0 = FAST_DETERMINISTIC, 1 = ATTESTED_SPECULATIVE
+  arenaId: number;           // HugePage arena handle
+  byteOffset: bigint;        // V_off inside colored arena
+  byteLength: number;
+  walSequenceId: bigint;     // Non-zero on Attested Lane (realitySink WAL anchor)
+}
+
+/**
+ * Emitted only after falsificationSuite clears Attested Lane mutations
+ * and overlay.ts performs an atomic pointer swap.
+ */
+export interface OverlayCommitReceipt {
+  readonly requestId: string;
+  readonly lane: ExecutionLane;
+  readonly walSequenceId: bigint;
+  readonly attestationDigestHex: string; // AES-GCM-256 tag (empty on Fast Lane)
+  readonly falsificationPassed: boolean;
+  readonly committedEpoch: bigint;
+  readonly elapsedUs: number;
+}
+
+
+By explicitly reserving PHASE2_PIM_CIM and PHASE2_PBIT_SMTJ inside BackendTarget, this ABI allows future Beyond-CMOS accelerators to attach directly beneath governor.ts without altering Layer 3 admission rules or Layer 4 surface code.
+
+9. Three-Phase Transition Roadmap to Native V4 Silicon
+
+Because Layers 1–3 isolate kernel intent (KernelDispatchRequest and Teal/CAKE IR dialects) from physical hardware execution behind the governor.ts ABI, the architecture scales across three hardware eras without rewriting application code:
+
+1. Phase 1 — Commodity Deployment (Sealed Day-1 Unified, Operational Now): Deploy the native Layer 1–2 core (Rust/C++ over pinned HugePages/CAT) and Layer 3–4 TypeScript control plane on x86_64 AVX-512/AVX2 hosts with hardware SR-IOV + virtio-gpu (rutabaga_gfx), Twill/Tawa/Teal compiler passes, Weave/MegaFlux megakernel scheduling, Prima.cpp/Halda home-cluster tiering, and FlashGPU-sim virtualized profiling.
+2. Phase 2 — Discrete Beyond-CMOS Coprocessors: Attach foundry-qualified 22nm/14nm BEOL ReRAM macros (HfO2/TaOx, adding ~5% to wafer costs, using 6-bit ADCs or comparator networks and Hessian mixed-precision within 2% of FP32), DRAM-PIM modules (UPMEM PIM-AI, Aquabolt-XL, GDDR6-AiM, LongSight CXL) for 2.23x–8.9x decode/GEMV acceleration, and VCMA-MRAM / s-MTJ p-bit coprocessors (~10 fJ cell energy, 8 ns relaxation time, dynamic clustering calibration at 0.9854 F1) via the PHASE2_PIM_CIM and PHASE2_PBIT_SMTJ backend targets.
+3. Phase 3 — Native Physical V4 Infrastructure: Unify analog ReRAM crossbars (including hybrid PCM + capacitor-on-gate training cells at 2x–1,000x efficiency), spintronic p-bit arrays, and asynchronous spatial dataflow fabrics (Intel CSA with sub-nanosecond dynamic power gating) onto a single co-designed multi-substrate platform.

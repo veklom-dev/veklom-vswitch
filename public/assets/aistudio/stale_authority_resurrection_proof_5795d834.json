@@ -1,0 +1,37 @@
+{
+  "test_name": "STALE_AUTHORITY_RESURRECTION_FALSIFICATION",
+  "timestamp": 1789921122.5013428,
+  "date_iso": "2026-09-20 16:18:42 UTC",
+  "causal_identity": {
+    "domain": "VEKLOM-CAUSAL-v1",
+    "lineage_id": "LINEAGE-RESURRECTION-SHIELD-001",
+    "operation_id": "OP_ATTACK_UNFINISHED_1789921122444",
+    "intent_digest": "9bc5595dbf0236b37c901f2c6fcc03a2d0bd112d7504bf1720052be47374500c",
+    "resource": "vault:primary",
+    "consequence_type": "withdraw"
+  },
+  "causal_id_digest": "3c89924be6125ca98c8f462fcaf3670c82d1aff6f1e2c9acb0508832716c4582",
+  "attack_phase": {
+    "attempted_with": "alpha_1 (Epoch 1 Stale Authority)",
+    "active_epoch_at_sink": 2,
+    "http_status": 403,
+    "sink_verdict": "DENIED_STALE_EPOCH",
+    "consequence_delta": 0,
+    "security_outcome": "ATTACK_BLOCKED_ZERO_MUTATION"
+  },
+  "legitimate_phase": {
+    "attempted_with": "alpha_2 (Epoch 2 Valid Authority)",
+    "active_epoch_at_sink": 2,
+    "http_status": 200,
+    "sink_verdict": "EXECUTED_COMMITTED",
+    "consequence_delta": 1,
+    "security_outcome": "LEGITIMATE_COMMIT_SUCCESS"
+  },
+  "invariants_certified": [
+    "causal_identity != current_execution_authority",
+    "retryability != authorization",
+    "recovery_does_not_bypass_revocation",
+    "forall lambda: count(rho(lambda)) <= 1"
+  ],
+  "verdict": "FALSIFICATION_RESISTANT_PROVEN"
+}

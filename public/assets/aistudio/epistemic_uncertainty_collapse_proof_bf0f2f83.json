@@ -1,0 +1,48 @@
+{
+  "proof_id": "PROOF-VCHIP-EPISTEMIC-COLLAPSE-001",
+  "timestamp": 1789919548.055498,
+  "date_iso": "2026-09-20 15:52:28 UTC",
+  "invariant": "P != A != M != C != K",
+  "variables": {
+    "P_computational_possession": 1,
+    "A_consequence_authority": 1,
+    "M_manifestation_earth_initial_pid": 22384,
+    "M_manifestation_earth_killed": true,
+    "M_manifestation_luna_pid": 19168,
+    "C_durable_consequence_state": 1,
+    "K_epistemic_history": [
+      "0 (PRE_EXECUTION)",
+      "? (CONNECTION_SEVERED_BARRIER_C)",
+      "1 (LUNA_COLLAPSE)"
+    ]
+  },
+  "causal_token": {
+    "lineage_id": "LINEAGE_ALPHA_EPISTEMIC_001",
+    "epoch": 1,
+    "operation_id": "OP_EPISTEMIC_MARS_1789919546066",
+    "antecedent_evidence_head": "EVID_ROOT_00000000000000000000000000000000",
+    "authority_signature": "745965c41497443270e87cac3c9cc7e1efcf25296d5a05a955921f8798d06d40ffa7d2353df2b546dd6d4bc1f0e006f713dd57f126ca80e938120ce6bf1d4d0e",
+    "authority_public_key": "5161ce362f30a3cb18ba3e441b02a6e40a8abdb88a1b97689e0efd8dfa938b02"
+  },
+  "barrier_c_execution": {
+    "target": "EARTH_COORDINATOR_8040",
+    "barrier": "BARRIER_C (Post-Commit, Pre-ACK)",
+    "kill_method": "Win32 TerminateProcess",
+    "transport_outcome": "CONNECTION_RESET"
+  },
+  "epistemic_collapse": {
+    "secondary_manifestation": "LUNA_COORDINATOR_8046",
+    "retry_acknowledged": true,
+    "idempotent_replay_flag": true,
+    "collapse_latency_ms": 40.63579998910427,
+    "consequence_external_id": "EXT-00139-OP_EPISTEMIC_MARS_1789919546066"
+  },
+  "ledger_audit": {
+    "counter_initial": 238,
+    "counter_final": 239,
+    "counter_delta": 1,
+    "operation_count_in_ledger": 1,
+    "invariant_verdict": "STRICT_CONSEQUENCE_ONCE_SATISFIED"
+  },
+  "verdict": "FALSIFICATION_RESISTANT_PROVEN"
+}

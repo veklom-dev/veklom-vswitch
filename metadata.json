@@ -1,0 +1,8 @@
+{
+  "name": "UACP v5 — Sovereign Control Plane",
+  "description": "Unified UACP v5 Swarm NOC & Veklom Operator Terminal powered by the UACP v4 ArbiterOS, SEKED, SAIQ, Memory Cycle, Decision Frames, and MCP kernel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "execution_id": "VCHIP-PHYS-001",
+  "epoch": 1,
+  "holder_id": "EARTH",
+  "authority_public_key": "f4409f73094388731a04feaaa89ee26200542623d534ba54b5f0bc5d64847543",
+  "state_root": "a7bb1bf8c48bfa4e072ddf06d31b0f292f8bf52884772a148a5b0d78bacd9fc1",
+  "evidence_head": "39a3aa838d69b41b48c7905aee6c3602d504dc9ec81cca23ee51acc2a4ac2d60"
+}

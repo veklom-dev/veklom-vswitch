@@ -1,0 +1,14 @@
+{
+  "benchmark": "PHASE 3 MULTIVERSE 10,000-TIMELINE STRESS HARNESS",
+  "proxy_port": 9016,
+  "sink_port": 9015,
+  "total_timelines": 10000,
+  "duration_s": 25.884209632873535,
+  "throughput_timelines_per_sec": 386.34,
+  "approved_commits": 5,
+  "pruned_timelines": 9995,
+  "physical_sink_records": 5,
+  "vcr3_max_tx_ceiling": 5,
+  "evidence_grade": "E4",
+  "verdict": "VLINK_PHASE3_MULTIVERSE_ISOLATION_PROVEN_E4"
+}

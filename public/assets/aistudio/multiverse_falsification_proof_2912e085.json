@@ -1,0 +1,56 @@
+{
+  "benchmark": "V-CHIP MULTIVERSE SPECULATIVE REALITY COLLAPSE",
+  "total_multiverses": 5,
+  "total_speculative_branches_spawned": 2500,
+  "total_branches_collapsed": 5,
+  "total_branches_annihilated_zero_cost": 2495,
+  "total_rogue_executions_blocked": 1000,
+  "mean_collapse_latency_us": 2944.1,
+  "min_collapse_latency_us": 2671.9,
+  "max_collapse_latency_us": 3432.8,
+  "total_test_duration_s": 0.1989,
+  "physical_ledger_records": 5,
+  "falsification_verdict": "VERIFIED_MATHEMATICALLY_SOUND_E4",
+  "collapse_results": [
+    {
+      "multiverse_id": "MV_SESSION_000",
+      "winner_branch_id": "1846e1a11cea287f86ca3cec89153b0cca42426610b8b17d8da7b8816f2e4059",
+      "status": "EXECUTED_COMMITTED",
+      "counter": 1,
+      "collapse_latency_us": 3432.8000037930906,
+      "receipt_sig": "4791018ae9a2108e..."
+    },
+    {
+      "multiverse_id": "MV_SESSION_001",
+      "winner_branch_id": "c1470b05a1fb26de14e2bc6509e28e68378a0eb2de0f5de1812c61300278ae64",
+      "status": "EXECUTED_COMMITTED",
+      "counter": 2,
+      "collapse_latency_us": 2671.8999724835157,
+      "receipt_sig": "c50ed4d0653eb4b9..."
+    },
+    {
+      "multiverse_id": "MV_SESSION_002",
+      "winner_branch_id": "aa5ccae61294451fd00212a5875f490e1de8f5ee15edb177ad43239ff983093c",
+      "status": "EXECUTED_COMMITTED",
+      "counter": 3,
+      "collapse_latency_us": 2879.1999793611467,
+      "receipt_sig": "35e4535bf82fbb98..."
+    },
+    {
+      "multiverse_id": "MV_SESSION_003",
+      "winner_branch_id": "dc0650f67e1aa724fa37c6383d3210b85692e6f2e383603b6e1c72094ddd73d5",
+      "status": "EXECUTED_COMMITTED",
+      "counter": 4,
+      "collapse_latency_us": 3035.400004591793,
+      "receipt_sig": "a9a0f4d68f9a8469..."
+    },
+    {
+      "multiverse_id": "MV_SESSION_004",
+      "winner_branch_id": "70275afa029eca99f2874ecaedf0d475a9b3be8d12410647b2519279dd93b061",
+      "status": "EXECUTED_COMMITTED",
+      "counter": 5,
+      "collapse_latency_us": 2701.2000209651887,
+      "receipt_sig": "abd4a64cce2094a4..."
+    }
+  ]
+}

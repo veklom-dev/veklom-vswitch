@@ -1,0 +1,20 @@
+{
+  "benchmark": "MASTER CRITIQUE REAL NETWORK SOCKET & STALE-AUTHORITY FALSIFICATION",
+  "protocol": "Real OS TCP Sockets via Standalone Network Chaos Proxy (:8065 -> :8044)",
+  "injected_fault": "Hardware TCP RST via SO_LINGER=0 before ACK delivery on Op #5",
+  "earth_total_operations": 5,
+  "luna_total_operations": 5,
+  "total_physical_commits": 10,
+  "sequence_range": "1..10",
+  "stale_replay_result": "HISTORICAL_READBACK (Delta C = 0)",
+  "stale_new_op_result": "DENIED_STALE_EPOCH (Delta C = 0)",
+  "zombie_leaked_mutations": 0,
+  "mathematical_invariants_held": [
+    "forall lambda: count(rho(lambda)) <= 1",
+    "Possession(code, state, key, network) != Authority",
+    "epoch_req < epoch_curr => Delta C = 0",
+    "Replay(lambda) => Readback(lambda) and Delta C = 0"
+  ],
+  "evidence_grade": "E4",
+  "verdict": "CRITIQUE_SINK_GOVERNED_CONSEQUENCE_PROVEN_E4"
+}

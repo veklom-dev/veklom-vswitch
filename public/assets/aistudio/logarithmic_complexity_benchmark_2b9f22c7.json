@@ -1,0 +1,74 @@
+{
+  "benchmark": "LOGARITHMIC DECADE COMPLEXITY ANALYSIS",
+  "decades_evaluated": [
+    10,
+    100,
+    1000,
+    10000,
+    50000
+  ],
+  "empirical_measurements": [
+    {
+      "branches_n": 10,
+      "legacy_undo_journal_us": 4000.0,
+      "vchip_reality_collapse_us": 360.0,
+      "speedup_multiplier": 11.1
+    },
+    {
+      "branches_n": 100,
+      "legacy_undo_journal_us": 3501.31,
+      "vchip_reality_collapse_us": 647.0,
+      "speedup_multiplier": 5.4
+    },
+    {
+      "branches_n": 1000,
+      "legacy_undo_journal_us": 5099.9,
+      "vchip_reality_collapse_us": 415.3,
+      "speedup_multiplier": 12.3
+    },
+    {
+      "branches_n": 10000,
+      "legacy_undo_journal_us": 17132.4,
+      "vchip_reality_collapse_us": 314.0,
+      "speedup_multiplier": 54.6
+    },
+    {
+      "branches_n": 50000,
+      "legacy_undo_journal_us": 115185.0,
+      "vchip_reality_collapse_us": 592.8,
+      "speedup_multiplier": 194.3
+    }
+  ],
+  "statistical_model_fitting": {
+    "vchip_collapse_model": {
+      "constant_model": {
+        "formula": "T(N) = a",
+        "a": 465.82,
+        "mse": 17149.91
+      },
+      "linear_model": {
+        "formula": "T(N) = a + b*N",
+        "a": 434.2,
+        "b": 0.002587389315905827,
+        "r2": 0.1448
+      },
+      "logarithmic_model": {
+        "formula": "T(N) = a + b*ln(N)",
+        "a": 434.54,
+        "b": 4.6217,
+        "r2": 0.0117
+      },
+      "defensible_characterization": "Observed empirical flat scaling with slope b ~ 0 over N = 10..50,000"
+    },
+    "legacy_undo_journal_model": {
+      "linear_model": {
+        "formula": "T(N) = a + b*N",
+        "a": 1529.77,
+        "b": 2.246273,
+        "r2": 0.9937
+      },
+      "defensible_characterization": "Linear growth O(N) with R^2 = 0.9937"
+    }
+  },
+  "verdict": "RIGOROUS_EMPIRICAL_FLAT_SCALING_ESTABLISHED"
+}

@@ -1,0 +1,21 @@
+{
+  "benchmark": "C-ASSEMBLY HARDWARE REGISTER BOUNDS CHECK MICRO-BENCHMARK",
+  "shared_library": "/app/libvchip.so",
+  "iterations": 500000,
+  "python_duration_ms": 109.376817,
+  "python_avg_ns_per_op": 218.753634,
+  "c_assembly_ffi_duration_ms": 2925.119632,
+  "c_assembly_ffi_avg_ns_per_op": 5850.239264,
+  "c_assembly_batch_duration_ms": 21.007772,
+  "c_assembly_batch_avg_ns_per_op": 42.015544,
+  "hardware_speedup_multiplier": 5.21,
+  "functional_equivalence": true,
+  "assembly_barriers": [
+    "lfence",
+    "mfence"
+  ],
+  "law0_continuum_geometry_enforced": true,
+  "null_safety_enforced": true,
+  "evidence_grade": "E4",
+  "verdict": "C_ASSEMBLY_BOUNDS_CHECK_ACCELERATION_PROVEN_E4"
+}

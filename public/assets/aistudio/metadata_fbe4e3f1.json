@@ -1,0 +1,8 @@
+{
+  "name": "VGPU Fabric OS",
+  "description": "V3+V4 Unified Virtual GPU Control Plane, Sovereign Silicon Switchboard, RaftSlab State Machine, and Recursive Self-Improvement Runtime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

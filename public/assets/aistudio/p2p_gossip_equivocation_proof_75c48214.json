@@ -1,0 +1,23 @@
+{
+  "benchmark": "P2P GOSSIP WIRE PROTOCOL & EQUIVOCATION ISOLATION",
+  "binary_wire_format": "!II16sQQ32s16s64s",
+  "frame_size_bytes": 152,
+  "aligned_frame_eval": "STATUS_STATE_ALIGNED",
+  "equivocation_eval": "CRITICAL_EXCEPTION: PROOF_OF_EQUIVOCATION_DETECTED",
+  "fork_lineage_eval": "CRITICAL_EXCEPTION: DIVERGENT_PCR_LINEAGE_DETECTED",
+  "isolation_verdict": "ISOLATION_RECOVERY_SUCCESSFUL",
+  "pre_ratchet_epoch": 3,
+  "post_ratchet_epoch": 4,
+  "blacklisted_nodes": [
+    "ROGUE_COORDINATOR_NODE"
+  ],
+  "isolation_log": [
+    "[1789929877.1740] Equivocation detected from peer: ROGUE_COORDINATOR_NODE",
+    "[1789929877.1740] Node ROGUE_COORDINATOR_NODE blacklisted. Revoking active Epoch 3 access keys.",
+    "[1789929877.1740] Network alarm broadcast complete. Triggering emergency epoch ratchet.",
+    "[1789929877.1740] VCR1 stepped to Epoch 4. Ephemeral key ratchet committed.",
+    "[1789929877.1740] Ledger forensic verification complete. Re-opening standard execution gates."
+  ],
+  "evidence_grade": "E4",
+  "verdict": "P2P_GOSSIP_EQUIVOCATION_ISOLATION_PROVEN_E4"
+}

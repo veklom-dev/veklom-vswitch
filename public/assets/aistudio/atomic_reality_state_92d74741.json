@@ -1,0 +1,221 @@
+{
+  "counter": 136,
+  "applied_operations": [
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_001",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910865077",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_002",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910866232",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_003",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910867295",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_004",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910868363",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_005",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910869464",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_006",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910870586",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_007",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910871655",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_008",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910872855",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_009",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910873951",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_A_010",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_A_1789910874958",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_001",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910876074",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_002",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910877082",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_003",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910878108",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_004",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910879141",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_005",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910880278",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_006",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910881325",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_007",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910882443",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_008",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910883585",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_009",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910884695",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_B_010",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_B_1789910885836",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_001",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910886883",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_002",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910887946",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_003",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910889055",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_004",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910890178",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_005",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910891311",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_006",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910892460",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_007",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910893585",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_008",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910894740",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_009",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910895743",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_CRASH_TRIAL_C_010",
+      "epoch": 1,
+      "operation_id": "OP_CRASH_C_1789910896870",
+      "holder_id": "MARS_CRASH_TESTER"
+    },
+    {
+      "execution_id": "EXEC_RACE_RACE_B_01",
+      "epoch": 1,
+      "operation_id": "OP_RACE_B_1789910898506",
+      "holder_id": "MARS_RACE_TESTER"
+    },
+    {
+      "execution_id": "EXEC_RACE_RACE_B_02",
+      "epoch": 1,
+      "operation_id": "OP_RACE_B_1789910899373",
+      "holder_id": "MARS_RACE_TESTER"
+    },
+    {
+      "execution_id": "EXEC_RACE_RACE_B_03",
+      "epoch": 1,
+      "operation_id": "OP_RACE_B_1789910900243",
+      "holder_id": "MARS_RACE_TESTER"
+    },
+    {
+      "execution_id": "EXEC_RACE_RACE_C_01",
+      "epoch": 1,
+      "operation_id": "OP_RACE_C_1789910901145",
+      "holder_id": "MARS_RACE_TESTER"
+    },
+    {
+      "execution_id": "EXEC_RACE_RACE_C_02",
+      "epoch": 1,
+      "operation_id": "OP_RACE_C_1789910902482",
+      "holder_id": "MARS_RACE_TESTER"
+    },
+    {
+      "execution_id": "EXEC_RACE_RACE_C_03",
+      "epoch": 1,
+      "operation_id": "OP_RACE_C_1789910903244",
+      "holder_id": "MARS_RACE_TESTER"
+    }
+  ]
+}

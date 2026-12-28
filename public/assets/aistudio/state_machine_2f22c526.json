@@ -1,0 +1,1926 @@
+{
+  "state": {
+    "counter": 101
+  },
+  "evidence_chain": [
+    {
+      "operation_id": "op_1",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 0,
+      "new_counter": 1,
+      "previous_state_root": "32672b0e18f1bf65ed6868eb2f2602650a8130f71b0e59095e34a20f807ef699",
+      "new_state_root": "6551c4422719a4802218ae8a47df8ce76be2f224905966c9e71956cf8d717ba6",
+      "previous_evidence_head": "fe3714245b84dadb8bc739688011b15a1c89e5b0a766600d2f58217028c0d25e",
+      "new_evidence_head": "9188f8a813a9afc3fbcc3f42a19c4efdd7b924f3e232f5744708c6cb37d8c04a",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.576735+00:00"
+      }
+    },
+    {
+      "operation_id": "op_2",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 1,
+      "new_counter": 2,
+      "previous_state_root": "6551c4422719a4802218ae8a47df8ce76be2f224905966c9e71956cf8d717ba6",
+      "new_state_root": "a32bd5c774bf9017c28d43a650d6004d9fd30bce64456d3f150029e225c6fe64",
+      "previous_evidence_head": "9188f8a813a9afc3fbcc3f42a19c4efdd7b924f3e232f5744708c6cb37d8c04a",
+      "new_evidence_head": "2e4f06c13f795587a426f0a269f89d62d225700739e5fb3942c260d91ba2c5dd",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.595539+00:00"
+      }
+    },
+    {
+      "operation_id": "op_3",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 2,
+      "new_counter": 3,
+      "previous_state_root": "a32bd5c774bf9017c28d43a650d6004d9fd30bce64456d3f150029e225c6fe64",
+      "new_state_root": "cb87f8a889de167df17a2b6a94cb3d2fd89e22170cddf09b8404ef887cecd5b1",
+      "previous_evidence_head": "2e4f06c13f795587a426f0a269f89d62d225700739e5fb3942c260d91ba2c5dd",
+      "new_evidence_head": "c02e851a59fab3a8ce95f74c06b265070aa38209c7631af1f4f1478ba69e5a47",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.607871+00:00"
+      }
+    },
+    {
+      "operation_id": "op_4",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 3,
+      "new_counter": 4,
+      "previous_state_root": "cb87f8a889de167df17a2b6a94cb3d2fd89e22170cddf09b8404ef887cecd5b1",
+      "new_state_root": "e287ce158370d2e1ad42c4c88e2818b15f6755fdaa47cc4d88df2f8d684be5fd",
+      "previous_evidence_head": "c02e851a59fab3a8ce95f74c06b265070aa38209c7631af1f4f1478ba69e5a47",
+      "new_evidence_head": "8207170e3063c61a4d12859ac01e81464c5255f910590268d07f2de4fbbbec92",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.616286+00:00"
+      }
+    },
+    {
+      "operation_id": "op_5",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 4,
+      "new_counter": 5,
+      "previous_state_root": "e287ce158370d2e1ad42c4c88e2818b15f6755fdaa47cc4d88df2f8d684be5fd",
+      "new_state_root": "3e4c735598082347844fb47d41f211906aed6786394802cc13640b3e874fe971",
+      "previous_evidence_head": "8207170e3063c61a4d12859ac01e81464c5255f910590268d07f2de4fbbbec92",
+      "new_evidence_head": "642c0996d99e724a77130f5ebc125c4136a7854085a6d0f8f518b99552038c1a",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.620940+00:00"
+      }
+    },
+    {
+      "operation_id": "op_6",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 5,
+      "new_counter": 6,
+      "previous_state_root": "3e4c735598082347844fb47d41f211906aed6786394802cc13640b3e874fe971",
+      "new_state_root": "612dab99d93576eb81c8a23c178d7f4a898ca3bd4bb84264843e3c5ea3bb08ff",
+      "previous_evidence_head": "642c0996d99e724a77130f5ebc125c4136a7854085a6d0f8f518b99552038c1a",
+      "new_evidence_head": "eb3ea7df16a5b9216c0e02b106bb30f8f745458358946a5bb8557f91a63bbd50",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.628559+00:00"
+      }
+    },
+    {
+      "operation_id": "op_7",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 6,
+      "new_counter": 7,
+      "previous_state_root": "612dab99d93576eb81c8a23c178d7f4a898ca3bd4bb84264843e3c5ea3bb08ff",
+      "new_state_root": "0ff0e67e82c4b5031f295436a297d8a9f1d4123cd1f3fa39c142e9d2759ddff3",
+      "previous_evidence_head": "eb3ea7df16a5b9216c0e02b106bb30f8f745458358946a5bb8557f91a63bbd50",
+      "new_evidence_head": "28c401b432d80d364e11b34ea631df4f75cf2f5ca7bc72065a7f48a9e3cb2dc1",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.633378+00:00"
+      }
+    },
+    {
+      "operation_id": "op_8",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 7,
+      "new_counter": 8,
+      "previous_state_root": "0ff0e67e82c4b5031f295436a297d8a9f1d4123cd1f3fa39c142e9d2759ddff3",
+      "new_state_root": "a4e5cb391b83fbd4e1c4e5797a7e366e22382c9d23066e158a7d174bce675b11",
+      "previous_evidence_head": "28c401b432d80d364e11b34ea631df4f75cf2f5ca7bc72065a7f48a9e3cb2dc1",
+      "new_evidence_head": "840a1ec61e4f5165360dbe07e20d6e57ba15ec684e53a7b27232c93c42016ea5",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.640696+00:00"
+      }
+    },
+    {
+      "operation_id": "op_9",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 8,
+      "new_counter": 9,
+      "previous_state_root": "a4e5cb391b83fbd4e1c4e5797a7e366e22382c9d23066e158a7d174bce675b11",
+      "new_state_root": "1ba9fdc73c585956b3cd179d5dedee8c07358aa2ee4fd9503326fad2db29ce07",
+      "previous_evidence_head": "840a1ec61e4f5165360dbe07e20d6e57ba15ec684e53a7b27232c93c42016ea5",
+      "new_evidence_head": "8d6beaf5657d192ba6d186c265a60d6415c996ce15b32019bbfcd3b87264d4d6",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.647143+00:00"
+      }
+    },
+    {
+      "operation_id": "op_10",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 9,
+      "new_counter": 10,
+      "previous_state_root": "1ba9fdc73c585956b3cd179d5dedee8c07358aa2ee4fd9503326fad2db29ce07",
+      "new_state_root": "fd5e4bad2e34629fccd596c0d00027e5207e5e919319d8f9252d6d5a51a88c9b",
+      "previous_evidence_head": "8d6beaf5657d192ba6d186c265a60d6415c996ce15b32019bbfcd3b87264d4d6",
+      "new_evidence_head": "b4441daa3a1d1c8ace5004c3d35b635b4a2e00dfe3411ad1af047fa55b35ffc4",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.677056+00:00"
+      }
+    },
+    {
+      "operation_id": "op_11",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 10,
+      "new_counter": 11,
+      "previous_state_root": "fd5e4bad2e34629fccd596c0d00027e5207e5e919319d8f9252d6d5a51a88c9b",
+      "new_state_root": "e80aec61123455d884b144e65a18f14066619d4e09354b8a114c9c7f6f97096d",
+      "previous_evidence_head": "b4441daa3a1d1c8ace5004c3d35b635b4a2e00dfe3411ad1af047fa55b35ffc4",
+      "new_evidence_head": "72cf389a62d6af6108ffc31d45c15e7ce89ede4344855b1e0832dfe72c2feb41",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.691753+00:00"
+      }
+    },
+    {
+      "operation_id": "op_12",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 11,
+      "new_counter": 12,
+      "previous_state_root": "e80aec61123455d884b144e65a18f14066619d4e09354b8a114c9c7f6f97096d",
+      "new_state_root": "e4b7b9ef35ca6731cb7b9797cd97572bb52e4240faec88fc931eaa9e1ebc7ac2",
+      "previous_evidence_head": "72cf389a62d6af6108ffc31d45c15e7ce89ede4344855b1e0832dfe72c2feb41",
+      "new_evidence_head": "356b0a925e42f09054823128b8498a1410eeef3b7bdc85451af330dd1f7fc689",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.702245+00:00"
+      }
+    },
+    {
+      "operation_id": "op_13",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 12,
+      "new_counter": 13,
+      "previous_state_root": "e4b7b9ef35ca6731cb7b9797cd97572bb52e4240faec88fc931eaa9e1ebc7ac2",
+      "new_state_root": "323d81a3c0282970f6f8acc29d5520a6349b0c7abf9d5b98094d9daa9f0f588a",
+      "previous_evidence_head": "356b0a925e42f09054823128b8498a1410eeef3b7bdc85451af330dd1f7fc689",
+      "new_evidence_head": "ce6468c1ef8803b30c79247fce48a7b9a19ff6ee7081d5533a0eeeec0748e2eb",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.724018+00:00"
+      }
+    },
+    {
+      "operation_id": "op_14",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 13,
+      "new_counter": 14,
+      "previous_state_root": "323d81a3c0282970f6f8acc29d5520a6349b0c7abf9d5b98094d9daa9f0f588a",
+      "new_state_root": "301e5f257de249f34b037d46e35e98b4a0a0672c0a8396c5194ce3a59cc6f55c",
+      "previous_evidence_head": "ce6468c1ef8803b30c79247fce48a7b9a19ff6ee7081d5533a0eeeec0748e2eb",
+      "new_evidence_head": "c788acafbbce08b8150f70c00fb727bdf8fabf10a983a6f9f2d2682c4e4a3211",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.738807+00:00"
+      }
+    },
+    {
+      "operation_id": "op_15",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 14,
+      "new_counter": 15,
+      "previous_state_root": "301e5f257de249f34b037d46e35e98b4a0a0672c0a8396c5194ce3a59cc6f55c",
+      "new_state_root": "91d3e4c86c255c299f4c3e16e41655eff8672f5d4bb5b5dd1a1c9c932d6b17fd",
+      "previous_evidence_head": "c788acafbbce08b8150f70c00fb727bdf8fabf10a983a6f9f2d2682c4e4a3211",
+      "new_evidence_head": "932c72fa6ae6ffacd6ee5104240065e309db449fa257d74a8442ff5fdd50af4f",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.754364+00:00"
+      }
+    },
+    {
+      "operation_id": "op_16",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 15,
+      "new_counter": 16,
+      "previous_state_root": "91d3e4c86c255c299f4c3e16e41655eff8672f5d4bb5b5dd1a1c9c932d6b17fd",
+      "new_state_root": "5831224d3c64e417c860251377806b7d01b9571bef4a2a1ff07e09ed3f2afe59",
+      "previous_evidence_head": "932c72fa6ae6ffacd6ee5104240065e309db449fa257d74a8442ff5fdd50af4f",
+      "new_evidence_head": "ed1d3c4add462f3b3e71fff2897e2c8670a8d3b4a8e30c739e727f4e93043d68",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.780432+00:00"
+      }
+    },
+    {
+      "operation_id": "op_17",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 16,
+      "new_counter": 17,
+      "previous_state_root": "5831224d3c64e417c860251377806b7d01b9571bef4a2a1ff07e09ed3f2afe59",
+      "new_state_root": "08600e2856836103485c65261e2e086a76cad5c916df570bd71206bbbe56fcca",
+      "previous_evidence_head": "ed1d3c4add462f3b3e71fff2897e2c8670a8d3b4a8e30c739e727f4e93043d68",
+      "new_evidence_head": "c76f5aa6e390d1c126e783d4a2e1c49a9709cf380aba9c31c0ca89a3346ce123",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.792702+00:00"
+      }
+    },
+    {
+      "operation_id": "op_18",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 17,
+      "new_counter": 18,
+      "previous_state_root": "08600e2856836103485c65261e2e086a76cad5c916df570bd71206bbbe56fcca",
+      "new_state_root": "e21f099f3292f859cf7171d3cc790598f360dec290452df78010cc3732bb2f72",
+      "previous_evidence_head": "c76f5aa6e390d1c126e783d4a2e1c49a9709cf380aba9c31c0ca89a3346ce123",
+      "new_evidence_head": "8c4f8e005993431155c5c09872362c4e67eb8e10c3fdee602b3eb009a61cda9b",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.800451+00:00"
+      }
+    },
+    {
+      "operation_id": "op_19",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 18,
+      "new_counter": 19,
+      "previous_state_root": "e21f099f3292f859cf7171d3cc790598f360dec290452df78010cc3732bb2f72",
+      "new_state_root": "2ec7bca0ada9bffd5911da974fb9be7d69322437d159069c93807562ce5e2448",
+      "previous_evidence_head": "8c4f8e005993431155c5c09872362c4e67eb8e10c3fdee602b3eb009a61cda9b",
+      "new_evidence_head": "4a37e8867cf2010d77ec68c762275bce40bebc9f22fa6891b4a452bd4bf52928",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.809794+00:00"
+      }
+    },
+    {
+      "operation_id": "op_20",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 19,
+      "new_counter": 20,
+      "previous_state_root": "2ec7bca0ada9bffd5911da974fb9be7d69322437d159069c93807562ce5e2448",
+      "new_state_root": "2e5a280cdf7ed9036e9c61da487a574be037167c76c5c7e5c09231c749371442",
+      "previous_evidence_head": "4a37e8867cf2010d77ec68c762275bce40bebc9f22fa6891b4a452bd4bf52928",
+      "new_evidence_head": "e2068c0d61545a0ce6619a2656f3a33a38ee6e14187f1bba2e9645737cee7eae",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.821347+00:00"
+      }
+    },
+    {
+      "operation_id": "op_21",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 20,
+      "new_counter": 21,
+      "previous_state_root": "2e5a280cdf7ed9036e9c61da487a574be037167c76c5c7e5c09231c749371442",
+      "new_state_root": "c23981a1cbd9c483d1248bfbea958c338d09657b9298768b22533849ab7a4b66",
+      "previous_evidence_head": "e2068c0d61545a0ce6619a2656f3a33a38ee6e14187f1bba2e9645737cee7eae",
+      "new_evidence_head": "bc3dbaa8a0864178508016c9b277447b5c396dd1c8d047ea15a30cf74dcaac92",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.829714+00:00"
+      }
+    },
+    {
+      "operation_id": "op_22",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 21,
+      "new_counter": 22,
+      "previous_state_root": "c23981a1cbd9c483d1248bfbea958c338d09657b9298768b22533849ab7a4b66",
+      "new_state_root": "80fc4629bae689599437f07cbf18290c1696a8f1214fbf29777d4505e8874518",
+      "previous_evidence_head": "bc3dbaa8a0864178508016c9b277447b5c396dd1c8d047ea15a30cf74dcaac92",
+      "new_evidence_head": "2d4f3be335c2503f3550d363225867bd9ce9549265b215ecb24c1fd46ee1fb6d",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.839776+00:00"
+      }
+    },
+    {
+      "operation_id": "op_23",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 22,
+      "new_counter": 23,
+      "previous_state_root": "80fc4629bae689599437f07cbf18290c1696a8f1214fbf29777d4505e8874518",
+      "new_state_root": "230f75cdd82859b9d302d6ea77cb65071cfb7d1c1d4d5ff4a7d659b0395e277d",
+      "previous_evidence_head": "2d4f3be335c2503f3550d363225867bd9ce9549265b215ecb24c1fd46ee1fb6d",
+      "new_evidence_head": "bef588788a206464e8c2ec25bfba7a9cc559fd8fbe67063ce045471bad0e2aec",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.848313+00:00"
+      }
+    },
+    {
+      "operation_id": "op_24",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 23,
+      "new_counter": 24,
+      "previous_state_root": "230f75cdd82859b9d302d6ea77cb65071cfb7d1c1d4d5ff4a7d659b0395e277d",
+      "new_state_root": "545981355935410d54a4c64325c791d3575696b71a2b4e8f7075cd5f3d54a9e1",
+      "previous_evidence_head": "bef588788a206464e8c2ec25bfba7a9cc559fd8fbe67063ce045471bad0e2aec",
+      "new_evidence_head": "2737b38432755702158071a95b9aca560ba99fcd3117439fab6e65ae55156379",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.852374+00:00"
+      }
+    },
+    {
+      "operation_id": "op_25",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 24,
+      "new_counter": 25,
+      "previous_state_root": "545981355935410d54a4c64325c791d3575696b71a2b4e8f7075cd5f3d54a9e1",
+      "new_state_root": "944e031962149dd9b66f08bd9d056f9eda929e3d3b7dd7417b7ea3c86153ef8c",
+      "previous_evidence_head": "2737b38432755702158071a95b9aca560ba99fcd3117439fab6e65ae55156379",
+      "new_evidence_head": "e80e86e7bc5f5838abea99d5f9e7ab15f7b1ef06928061653ec2511ca1b2a180",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.862818+00:00"
+      }
+    },
+    {
+      "operation_id": "op_26",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 25,
+      "new_counter": 26,
+      "previous_state_root": "944e031962149dd9b66f08bd9d056f9eda929e3d3b7dd7417b7ea3c86153ef8c",
+      "new_state_root": "aee1c1e22943ea9cbb85407d7982a85898cb3ff1798fbe06bc53483a6b8f7e76",
+      "previous_evidence_head": "e80e86e7bc5f5838abea99d5f9e7ab15f7b1ef06928061653ec2511ca1b2a180",
+      "new_evidence_head": "de0d4ebad52c032765a09288fafd2e0cff4993427cdbdf4b7b282afa967dca7a",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.877603+00:00"
+      }
+    },
+    {
+      "operation_id": "op_27",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 26,
+      "new_counter": 27,
+      "previous_state_root": "aee1c1e22943ea9cbb85407d7982a85898cb3ff1798fbe06bc53483a6b8f7e76",
+      "new_state_root": "a17649f43b394b0197b70e6d55a8a47aa168b5b374f22ccd714dcba51b03c35d",
+      "previous_evidence_head": "de0d4ebad52c032765a09288fafd2e0cff4993427cdbdf4b7b282afa967dca7a",
+      "new_evidence_head": "e89ff657a725f6a96cacb3a28bbc590e250f37eb72226a8771daafaf064da534",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.902779+00:00"
+      }
+    },
+    {
+      "operation_id": "op_28",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 27,
+      "new_counter": 28,
+      "previous_state_root": "a17649f43b394b0197b70e6d55a8a47aa168b5b374f22ccd714dcba51b03c35d",
+      "new_state_root": "105f0c0a2d5d7d28439fb5cefc2415ca8f1479a6f7ba6844535616482af4ca0b",
+      "previous_evidence_head": "e89ff657a725f6a96cacb3a28bbc590e250f37eb72226a8771daafaf064da534",
+      "new_evidence_head": "ba58ae84862430e4e1cb337bd1443cc8e0f076d17dc6d23ea0b21db56c1cea08",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.926586+00:00"
+      }
+    },
+    {
+      "operation_id": "op_29",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 28,
+      "new_counter": 29,
+      "previous_state_root": "105f0c0a2d5d7d28439fb5cefc2415ca8f1479a6f7ba6844535616482af4ca0b",
+      "new_state_root": "d8aecffb3c818ab62be97cc525c496af2db1355711adc4981c488fff23940b3a",
+      "previous_evidence_head": "ba58ae84862430e4e1cb337bd1443cc8e0f076d17dc6d23ea0b21db56c1cea08",
+      "new_evidence_head": "78867696879be3ace212773aceea9eae0ea7ce28c2e3b48bd0b5c55242e84f5d",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.948332+00:00"
+      }
+    },
+    {
+      "operation_id": "op_30",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 29,
+      "new_counter": 30,
+      "previous_state_root": "d8aecffb3c818ab62be97cc525c496af2db1355711adc4981c488fff23940b3a",
+      "new_state_root": "24a71719e54aef81807dc67b705c496a5fc19d29e82172d7857c65018f2cc824",
+      "previous_evidence_head": "78867696879be3ace212773aceea9eae0ea7ce28c2e3b48bd0b5c55242e84f5d",
+      "new_evidence_head": "c458a9dca4fd8b5526d52927dacf461f0a43c4fa5083b9cbe96b1b626070bfbd",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.952650+00:00"
+      }
+    },
+    {
+      "operation_id": "op_31",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 30,
+      "new_counter": 31,
+      "previous_state_root": "24a71719e54aef81807dc67b705c496a5fc19d29e82172d7857c65018f2cc824",
+      "new_state_root": "78ddb549413c88393d93a58c4c89353840287e469ffcb4288f91ca1cbad3c2de",
+      "previous_evidence_head": "c458a9dca4fd8b5526d52927dacf461f0a43c4fa5083b9cbe96b1b626070bfbd",
+      "new_evidence_head": "6d6069b01bd5435c5f9f0d52336a31af1e8fe68a7eaa3d23b289c2333ff63cc4",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.967134+00:00"
+      }
+    },
+    {
+      "operation_id": "op_32",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 31,
+      "new_counter": 32,
+      "previous_state_root": "78ddb549413c88393d93a58c4c89353840287e469ffcb4288f91ca1cbad3c2de",
+      "new_state_root": "48633d50de91bfc910e5a914e1480582b1f784de589ac97b752c917bf2bc7ca9",
+      "previous_evidence_head": "6d6069b01bd5435c5f9f0d52336a31af1e8fe68a7eaa3d23b289c2333ff63cc4",
+      "new_evidence_head": "e598b29ec2a81261896156c08258db58f1d7ec733147911f5e3ad7f49182a75e",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.979386+00:00"
+      }
+    },
+    {
+      "operation_id": "op_33",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 32,
+      "new_counter": 33,
+      "previous_state_root": "48633d50de91bfc910e5a914e1480582b1f784de589ac97b752c917bf2bc7ca9",
+      "new_state_root": "8146f1bb6410c59f244b2d00d3bf3b0973738b202e76510035bdaf660b17640f",
+      "previous_evidence_head": "e598b29ec2a81261896156c08258db58f1d7ec733147911f5e3ad7f49182a75e",
+      "new_evidence_head": "e100e21b48bd8cb0f440f13d8dd502652ff4cac4dd959ed7e81e9e51cb063dde",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.987953+00:00"
+      }
+    },
+    {
+      "operation_id": "op_34",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 33,
+      "new_counter": 34,
+      "previous_state_root": "8146f1bb6410c59f244b2d00d3bf3b0973738b202e76510035bdaf660b17640f",
+      "new_state_root": "ac9afbbda1a4869f25b990dc221fd1969b0427542b55608ba3e37b88aa5073c7",
+      "previous_evidence_head": "e100e21b48bd8cb0f440f13d8dd502652ff4cac4dd959ed7e81e9e51cb063dde",
+      "new_evidence_head": "ca3ade7356988b3a41c6e7a832e297818ad5930157db52f1a64d9d2aa693201a",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:50.999349+00:00"
+      }
+    },
+    {
+      "operation_id": "op_35",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 34,
+      "new_counter": 35,
+      "previous_state_root": "ac9afbbda1a4869f25b990dc221fd1969b0427542b55608ba3e37b88aa5073c7",
+      "new_state_root": "9ec01281a426382e6014af5b21ffb9613986634cddfb5c705be2bdb5d3d9145e",
+      "previous_evidence_head": "ca3ade7356988b3a41c6e7a832e297818ad5930157db52f1a64d9d2aa693201a",
+      "new_evidence_head": "f387be2281dad678f5c9b0143035744310462df0fb2534307692f4feb52a63ca",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.007220+00:00"
+      }
+    },
+    {
+      "operation_id": "op_36",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 35,
+      "new_counter": 36,
+      "previous_state_root": "9ec01281a426382e6014af5b21ffb9613986634cddfb5c705be2bdb5d3d9145e",
+      "new_state_root": "5840f4d9655458fe4fc02ca4ea9254d4067b0eaf13e953fafcb5b997f7512723",
+      "previous_evidence_head": "f387be2281dad678f5c9b0143035744310462df0fb2534307692f4feb52a63ca",
+      "new_evidence_head": "5aa4da83bf366fda40f442f93703f4f986eb0b49e00f16f07ca804864b9c94c8",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.014181+00:00"
+      }
+    },
+    {
+      "operation_id": "op_37",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 36,
+      "new_counter": 37,
+      "previous_state_root": "5840f4d9655458fe4fc02ca4ea9254d4067b0eaf13e953fafcb5b997f7512723",
+      "new_state_root": "3e978eb07a85e70cd5ed187b10c9a069873753c42215abb6d8edeebf48fe6c37",
+      "previous_evidence_head": "5aa4da83bf366fda40f442f93703f4f986eb0b49e00f16f07ca804864b9c94c8",
+      "new_evidence_head": "3970bb053be060be64aa6eb9ba3eb73241e659eea868c58c172c06845ce32670",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.020236+00:00"
+      }
+    },
+    {
+      "operation_id": "op_38",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 37,
+      "new_counter": 38,
+      "previous_state_root": "3e978eb07a85e70cd5ed187b10c9a069873753c42215abb6d8edeebf48fe6c37",
+      "new_state_root": "459a9c34001a7fcd93562b7117b2249a91495dc20a542eb0aa4b3d9deb295c7b",
+      "previous_evidence_head": "3970bb053be060be64aa6eb9ba3eb73241e659eea868c58c172c06845ce32670",
+      "new_evidence_head": "c1e5fad5b22f5f14765c1110fcbd3c22f042278cfc6185d35f3163053167386e",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.032202+00:00"
+      }
+    },
+    {
+      "operation_id": "op_39",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 38,
+      "new_counter": 39,
+      "previous_state_root": "459a9c34001a7fcd93562b7117b2249a91495dc20a542eb0aa4b3d9deb295c7b",
+      "new_state_root": "3e2d47c6867a31fd197c3ca6e6320edbd3f274d764a2392c84300ae1218008c3",
+      "previous_evidence_head": "c1e5fad5b22f5f14765c1110fcbd3c22f042278cfc6185d35f3163053167386e",
+      "new_evidence_head": "3831127042fdaf0c6fc20ff0b50d455d96c86eabb31e6b48cce9bfdddf444cb1",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.040277+00:00"
+      }
+    },
+    {
+      "operation_id": "op_40",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 39,
+      "new_counter": 40,
+      "previous_state_root": "3e2d47c6867a31fd197c3ca6e6320edbd3f274d764a2392c84300ae1218008c3",
+      "new_state_root": "769f23ce861618230048c7f1c4e4b7b25ffb8ea037118c7ebb2bc55ea3c43401",
+      "previous_evidence_head": "3831127042fdaf0c6fc20ff0b50d455d96c86eabb31e6b48cce9bfdddf444cb1",
+      "new_evidence_head": "6ae4431e3b4c24637de461d48e32ae5efdddc3fcb4cb42475bb60b555bda19fc",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.047617+00:00"
+      }
+    },
+    {
+      "operation_id": "op_41",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 40,
+      "new_counter": 41,
+      "previous_state_root": "769f23ce861618230048c7f1c4e4b7b25ffb8ea037118c7ebb2bc55ea3c43401",
+      "new_state_root": "e4e5654d7cd95ed9f33c2f4e2f68c812774223cf45092fc7fb798e93858eddf9",
+      "previous_evidence_head": "6ae4431e3b4c24637de461d48e32ae5efdddc3fcb4cb42475bb60b555bda19fc",
+      "new_evidence_head": "8ec9a0c1ac0bd9ad7b93dcbdd75f44b93bc1f89c5b48a5605b7c32a65787df53",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.055430+00:00"
+      }
+    },
+    {
+      "operation_id": "op_42",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 41,
+      "new_counter": 42,
+      "previous_state_root": "e4e5654d7cd95ed9f33c2f4e2f68c812774223cf45092fc7fb798e93858eddf9",
+      "new_state_root": "cdca260aeb09d45a7bb91499513e51fa68f0269abe12d83095f5baae5d3c7d69",
+      "previous_evidence_head": "8ec9a0c1ac0bd9ad7b93dcbdd75f44b93bc1f89c5b48a5605b7c32a65787df53",
+      "new_evidence_head": "28ec4662e33ab41e7d8d517cee813e98b3008cc63dd91ebd7a459c487aa8ab42",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.079995+00:00"
+      }
+    },
+    {
+      "operation_id": "op_43",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 42,
+      "new_counter": 43,
+      "previous_state_root": "cdca260aeb09d45a7bb91499513e51fa68f0269abe12d83095f5baae5d3c7d69",
+      "new_state_root": "7f5528445666a5bba39860eeb6a30307de3c0c2a4c8c808d754a2bcaeca75012",
+      "previous_evidence_head": "28ec4662e33ab41e7d8d517cee813e98b3008cc63dd91ebd7a459c487aa8ab42",
+      "new_evidence_head": "00680f1f1bb66c1fa8baa0a9542a9b8061e1661d5f24661b06d8498f2687993c",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.112959+00:00"
+      }
+    },
+    {
+      "operation_id": "op_44",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 43,
+      "new_counter": 44,
+      "previous_state_root": "7f5528445666a5bba39860eeb6a30307de3c0c2a4c8c808d754a2bcaeca75012",
+      "new_state_root": "fef6fcfeb10663f093ea03dded4bfeab5e9b4c8f6377537204883677f0074498",
+      "previous_evidence_head": "00680f1f1bb66c1fa8baa0a9542a9b8061e1661d5f24661b06d8498f2687993c",
+      "new_evidence_head": "7af2bf64b7a58d82b4f04c769319a240b0be8916a7e454d36042db5659fd3a2f",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.128316+00:00"
+      }
+    },
+    {
+      "operation_id": "op_45",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 44,
+      "new_counter": 45,
+      "previous_state_root": "fef6fcfeb10663f093ea03dded4bfeab5e9b4c8f6377537204883677f0074498",
+      "new_state_root": "4025d46322299e5945d67c0377bdb20489df2eef0b2dc149e4401db27ae35f54",
+      "previous_evidence_head": "7af2bf64b7a58d82b4f04c769319a240b0be8916a7e454d36042db5659fd3a2f",
+      "new_evidence_head": "6a95b4d635e7c3c3b9544e5208e92bfe7623f7673938b8fc9097ddcfcdf7a3d1",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.142281+00:00"
+      }
+    },
+    {
+      "operation_id": "op_46",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 45,
+      "new_counter": 46,
+      "previous_state_root": "4025d46322299e5945d67c0377bdb20489df2eef0b2dc149e4401db27ae35f54",
+      "new_state_root": "125086d3f8b3b3d86ce4fb95da3b259826d530d93eab500a9b03b66e25fd8cee",
+      "previous_evidence_head": "6a95b4d635e7c3c3b9544e5208e92bfe7623f7673938b8fc9097ddcfcdf7a3d1",
+      "new_evidence_head": "fa5fc3845479d5c616f6aa38ddcf8959ac480657f849a758487b475a445e2c14",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.153017+00:00"
+      }
+    },
+    {
+      "operation_id": "op_47",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 46,
+      "new_counter": 47,
+      "previous_state_root": "125086d3f8b3b3d86ce4fb95da3b259826d530d93eab500a9b03b66e25fd8cee",
+      "new_state_root": "2e63cfddbf4e6d9dc6e36442ec01a47474cd7ab68f34036c02fa59fa24ef645d",
+      "previous_evidence_head": "fa5fc3845479d5c616f6aa38ddcf8959ac480657f849a758487b475a445e2c14",
+      "new_evidence_head": "75bfefc8e96db17ff72971d680acf23a9c905ac18c7e8f5d6506ecac5717d6e4",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.167695+00:00"
+      }
+    },
+    {
+      "operation_id": "op_48",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 47,
+      "new_counter": 48,
+      "previous_state_root": "2e63cfddbf4e6d9dc6e36442ec01a47474cd7ab68f34036c02fa59fa24ef645d",
+      "new_state_root": "7e6a2950208c2ac34bd1bd0d909047fb7d2acca9d981722370325054226ed164",
+      "previous_evidence_head": "75bfefc8e96db17ff72971d680acf23a9c905ac18c7e8f5d6506ecac5717d6e4",
+      "new_evidence_head": "8ace949cca6273be0cc0d252a0f37570d4aacbc6d8ecede5c8627d8356b49d89",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.175954+00:00"
+      }
+    },
+    {
+      "operation_id": "op_49",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 48,
+      "new_counter": 49,
+      "previous_state_root": "7e6a2950208c2ac34bd1bd0d909047fb7d2acca9d981722370325054226ed164",
+      "new_state_root": "8b8e49fb416f9ccf8043e87046d7a14310a3cc08a8cbf7a69fcb0ea7beb10afa",
+      "previous_evidence_head": "8ace949cca6273be0cc0d252a0f37570d4aacbc6d8ecede5c8627d8356b49d89",
+      "new_evidence_head": "f1bb867e5d9d3ef04c7fea94202e9036945148770d0da4862e9f0a6cdefd8140",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.187090+00:00"
+      }
+    },
+    {
+      "operation_id": "op_50",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 49,
+      "new_counter": 50,
+      "previous_state_root": "8b8e49fb416f9ccf8043e87046d7a14310a3cc08a8cbf7a69fcb0ea7beb10afa",
+      "new_state_root": "91290149d9ceb4d5a87fa9a051f117064832e811971598bbe2b27b529d20db06",
+      "previous_evidence_head": "f1bb867e5d9d3ef04c7fea94202e9036945148770d0da4862e9f0a6cdefd8140",
+      "new_evidence_head": "157162f8fc8bf766e214a5a40f8f09bd38f1f39f9dbd4524e25960bde0db1684",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.199467+00:00"
+      }
+    },
+    {
+      "operation_id": "op_51",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 50,
+      "new_counter": 51,
+      "previous_state_root": "91290149d9ceb4d5a87fa9a051f117064832e811971598bbe2b27b529d20db06",
+      "new_state_root": "5355508cf6cd785ba32039c0d364de8efce1dd6c6ca20d66ef6755ed73292d48",
+      "previous_evidence_head": "157162f8fc8bf766e214a5a40f8f09bd38f1f39f9dbd4524e25960bde0db1684",
+      "new_evidence_head": "3947a140810e6b8d23ac4b723d2d4e9ec2ef926835403a3346a9113354af2040",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.208890+00:00"
+      }
+    },
+    {
+      "operation_id": "op_52",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 51,
+      "new_counter": 52,
+      "previous_state_root": "5355508cf6cd785ba32039c0d364de8efce1dd6c6ca20d66ef6755ed73292d48",
+      "new_state_root": "dbbc5f34e9005582e5d66d907ac6407aef2fd9ae0b0200f594144c5e2678ddce",
+      "previous_evidence_head": "3947a140810e6b8d23ac4b723d2d4e9ec2ef926835403a3346a9113354af2040",
+      "new_evidence_head": "339ea07fd5400e3b8d54ce934cc9790537cdb238eed6ac228c86f160a31ab9c7",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.214947+00:00"
+      }
+    },
+    {
+      "operation_id": "op_53",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 52,
+      "new_counter": 53,
+      "previous_state_root": "dbbc5f34e9005582e5d66d907ac6407aef2fd9ae0b0200f594144c5e2678ddce",
+      "new_state_root": "d7577a52970d266bd01765acd89a9830266005c042afe7849a492b3079626c76",
+      "previous_evidence_head": "339ea07fd5400e3b8d54ce934cc9790537cdb238eed6ac228c86f160a31ab9c7",
+      "new_evidence_head": "24bc2fe030c503f1ce7b5494f6d31b7fd13e22d62dc4bfd2b88b1d7bae7af959",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.238312+00:00"
+      }
+    },
+    {
+      "operation_id": "op_54",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 53,
+      "new_counter": 54,
+      "previous_state_root": "d7577a52970d266bd01765acd89a9830266005c042afe7849a492b3079626c76",
+      "new_state_root": "7fa6af821ce9d1736671cc5765c07ba9ff26c1bd20a28d3ec5dc2275403d84ce",
+      "previous_evidence_head": "24bc2fe030c503f1ce7b5494f6d31b7fd13e22d62dc4bfd2b88b1d7bae7af959",
+      "new_evidence_head": "0a7e94cd1ecf9a9a0e9a4748f0a1e22fc110363a601abd0843c740fd606b4540",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.268902+00:00"
+      }
+    },
+    {
+      "operation_id": "op_55",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 54,
+      "new_counter": 55,
+      "previous_state_root": "7fa6af821ce9d1736671cc5765c07ba9ff26c1bd20a28d3ec5dc2275403d84ce",
+      "new_state_root": "b6aaf38353d58f35c245246c9511281f137eb7fc7e23f23e4879401d9148ab23",
+      "previous_evidence_head": "0a7e94cd1ecf9a9a0e9a4748f0a1e22fc110363a601abd0843c740fd606b4540",
+      "new_evidence_head": "d164737b7a60aa210ba421b5a0480e00badaf39001670c182bc4c14f18393e4c",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.279634+00:00"
+      }
+    },
+    {
+      "operation_id": "op_56",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 55,
+      "new_counter": 56,
+      "previous_state_root": "b6aaf38353d58f35c245246c9511281f137eb7fc7e23f23e4879401d9148ab23",
+      "new_state_root": "1f0654bdc071db7a738d18c105ed88a182d9f408632a05e730fedb8e57c23d9b",
+      "previous_evidence_head": "d164737b7a60aa210ba421b5a0480e00badaf39001670c182bc4c14f18393e4c",
+      "new_evidence_head": "6afe34b7e8e15014e9dd01ada93b77258f118beaf2ac0c5477e9d0f9b491fd53",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.286724+00:00"
+      }
+    },
+    {
+      "operation_id": "op_57",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 56,
+      "new_counter": 57,
+      "previous_state_root": "1f0654bdc071db7a738d18c105ed88a182d9f408632a05e730fedb8e57c23d9b",
+      "new_state_root": "c0a6447f31f2a0c7cd4163d74c1f806dfe5298429d704849d22cedca45c0d485",
+      "previous_evidence_head": "6afe34b7e8e15014e9dd01ada93b77258f118beaf2ac0c5477e9d0f9b491fd53",
+      "new_evidence_head": "4421df96417dad354ef1e25a84cd121b1c9d91250de45c6873e22a15d27634ad",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.299650+00:00"
+      }
+    },
+    {
+      "operation_id": "op_58",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 57,
+      "new_counter": 58,
+      "previous_state_root": "c0a6447f31f2a0c7cd4163d74c1f806dfe5298429d704849d22cedca45c0d485",
+      "new_state_root": "7f7294c41ed8b2366f88b8cc3d7a05b94d15f84fb66825a484d85e605f1bf4ab",
+      "previous_evidence_head": "4421df96417dad354ef1e25a84cd121b1c9d91250de45c6873e22a15d27634ad",
+      "new_evidence_head": "62932967e81be106821aaa7510e18f8ad8d2cfe95d8122c1e087c8a49abeb2c3",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.308831+00:00"
+      }
+    },
+    {
+      "operation_id": "op_59",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 58,
+      "new_counter": 59,
+      "previous_state_root": "7f7294c41ed8b2366f88b8cc3d7a05b94d15f84fb66825a484d85e605f1bf4ab",
+      "new_state_root": "a21d70013b94b7037a387b2863355483f95eadeb7c9458a5358eacb909c293e9",
+      "previous_evidence_head": "62932967e81be106821aaa7510e18f8ad8d2cfe95d8122c1e087c8a49abeb2c3",
+      "new_evidence_head": "59f5cdc3f05c2978b4528a26034d94828be7f94fa2e8bfab876c4416facbbaa9",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.323625+00:00"
+      }
+    },
+    {
+      "operation_id": "op_60",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 59,
+      "new_counter": 60,
+      "previous_state_root": "a21d70013b94b7037a387b2863355483f95eadeb7c9458a5358eacb909c293e9",
+      "new_state_root": "dad66dc8950aecd29ad6b14f825a932de4d253b45d0af2fe1abeb574d600b2a2",
+      "previous_evidence_head": "59f5cdc3f05c2978b4528a26034d94828be7f94fa2e8bfab876c4416facbbaa9",
+      "new_evidence_head": "7d1a6c62c02cb8a0d9088d0d0005bba69d35b9be9d5aa018d9ab6edd0ae2540b",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.335536+00:00"
+      }
+    },
+    {
+      "operation_id": "op_61",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 60,
+      "new_counter": 61,
+      "previous_state_root": "dad66dc8950aecd29ad6b14f825a932de4d253b45d0af2fe1abeb574d600b2a2",
+      "new_state_root": "5366b688f6e99f8672dc773d6e1a87c83c79a3fd5b7d6d3be101cb7219fa2673",
+      "previous_evidence_head": "7d1a6c62c02cb8a0d9088d0d0005bba69d35b9be9d5aa018d9ab6edd0ae2540b",
+      "new_evidence_head": "9ab4f64601d58b74cc02d5098684c0344957f621837cfad31d61cbfaaeb51e5f",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.352690+00:00"
+      }
+    },
+    {
+      "operation_id": "op_62",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 61,
+      "new_counter": 62,
+      "previous_state_root": "5366b688f6e99f8672dc773d6e1a87c83c79a3fd5b7d6d3be101cb7219fa2673",
+      "new_state_root": "d92f242bf555672031ca4f313e03573b01f87a8d0d06aee84f0e0688b6887632",
+      "previous_evidence_head": "9ab4f64601d58b74cc02d5098684c0344957f621837cfad31d61cbfaaeb51e5f",
+      "new_evidence_head": "8a29efa7c8cc965781ab43b5d7765757238347a08d75de02422227639bd5f61d",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.376959+00:00"
+      }
+    },
+    {
+      "operation_id": "op_63",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 62,
+      "new_counter": 63,
+      "previous_state_root": "d92f242bf555672031ca4f313e03573b01f87a8d0d06aee84f0e0688b6887632",
+      "new_state_root": "8299720b59defd96a050f212f849b7462884ffae9aac09e2a474d977c33936ad",
+      "previous_evidence_head": "8a29efa7c8cc965781ab43b5d7765757238347a08d75de02422227639bd5f61d",
+      "new_evidence_head": "75a7a4b9c3f45ef33f410ab0d9568d57803cf469fed2c43e1f3ca4abc9fd3739",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.400235+00:00"
+      }
+    },
+    {
+      "operation_id": "op_64",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 63,
+      "new_counter": 64,
+      "previous_state_root": "8299720b59defd96a050f212f849b7462884ffae9aac09e2a474d977c33936ad",
+      "new_state_root": "b48e1690e2671c8e6cedbf818194a25f8374489b46a579230c5ddb5fbe50e14f",
+      "previous_evidence_head": "75a7a4b9c3f45ef33f410ab0d9568d57803cf469fed2c43e1f3ca4abc9fd3739",
+      "new_evidence_head": "3d8d4032373b885b0bb6b2f5331fc787bbfa248da5886d7c7f3ffbe9c72a3869",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.406680+00:00"
+      }
+    },
+    {
+      "operation_id": "op_65",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 64,
+      "new_counter": 65,
+      "previous_state_root": "b48e1690e2671c8e6cedbf818194a25f8374489b46a579230c5ddb5fbe50e14f",
+      "new_state_root": "b54e1ee423be9b6e8cc5b2e9280e7b9db4c37091c0243993126395b1b3c444f9",
+      "previous_evidence_head": "3d8d4032373b885b0bb6b2f5331fc787bbfa248da5886d7c7f3ffbe9c72a3869",
+      "new_evidence_head": "5f26b990c6779eb684cbc15cbe2c1842a51b5f8b5deafff07022b8f15d2788e8",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.416000+00:00"
+      }
+    },
+    {
+      "operation_id": "op_66",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 65,
+      "new_counter": 66,
+      "previous_state_root": "b54e1ee423be9b6e8cc5b2e9280e7b9db4c37091c0243993126395b1b3c444f9",
+      "new_state_root": "2ab9aac05f41d3eca1b0459db03406b20beed0c33ae762eb2936638a3c5d2c69",
+      "previous_evidence_head": "5f26b990c6779eb684cbc15cbe2c1842a51b5f8b5deafff07022b8f15d2788e8",
+      "new_evidence_head": "56c4e8955ef3964e72217c863249be2a2358f2145bb8091841844238de6392c2",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.420823+00:00"
+      }
+    },
+    {
+      "operation_id": "op_67",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 66,
+      "new_counter": 67,
+      "previous_state_root": "2ab9aac05f41d3eca1b0459db03406b20beed0c33ae762eb2936638a3c5d2c69",
+      "new_state_root": "7959940204e7bd1047e61ce205e1e467320c092416021a37fdd3b56a6b969771",
+      "previous_evidence_head": "56c4e8955ef3964e72217c863249be2a2358f2145bb8091841844238de6392c2",
+      "new_evidence_head": "e75b5191ea6ecdf3491c4a525a659f59ade327079d5fd10ebd7f135efb6e29f8",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.429795+00:00"
+      }
+    },
+    {
+      "operation_id": "op_68",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 67,
+      "new_counter": 68,
+      "previous_state_root": "7959940204e7bd1047e61ce205e1e467320c092416021a37fdd3b56a6b969771",
+      "new_state_root": "7ed017fd8482fc3c43e1e6109c1c0702d2eb3f33f660647ded57471f7c31033b",
+      "previous_evidence_head": "e75b5191ea6ecdf3491c4a525a659f59ade327079d5fd10ebd7f135efb6e29f8",
+      "new_evidence_head": "459a2136d97b85766854316a5f638afb4bee7af6f45f9bf4fe7f144d2d73e19d",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.458960+00:00"
+      }
+    },
+    {
+      "operation_id": "op_69",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 68,
+      "new_counter": 69,
+      "previous_state_root": "7ed017fd8482fc3c43e1e6109c1c0702d2eb3f33f660647ded57471f7c31033b",
+      "new_state_root": "70ddbc4136b67ee2150c2f532c5780da46edc4347779ab0cfba561c861019d4c",
+      "previous_evidence_head": "459a2136d97b85766854316a5f638afb4bee7af6f45f9bf4fe7f144d2d73e19d",
+      "new_evidence_head": "0ea8cd673c03c04b7f4dafcf6fb933e20c799db9197f60e955b688e3d4662363",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.465159+00:00"
+      }
+    },
+    {
+      "operation_id": "op_70",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 69,
+      "new_counter": 70,
+      "previous_state_root": "70ddbc4136b67ee2150c2f532c5780da46edc4347779ab0cfba561c861019d4c",
+      "new_state_root": "69e4851453cb0e77f634610790ff95910ef6dff2e1078506caef40721cb72053",
+      "previous_evidence_head": "0ea8cd673c03c04b7f4dafcf6fb933e20c799db9197f60e955b688e3d4662363",
+      "new_evidence_head": "b903817606b269017dd0da6857f7eb90da541dee798cb43a82d1ce2806c6df55",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.475911+00:00"
+      }
+    },
+    {
+      "operation_id": "op_71",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 70,
+      "new_counter": 71,
+      "previous_state_root": "69e4851453cb0e77f634610790ff95910ef6dff2e1078506caef40721cb72053",
+      "new_state_root": "b81d76a2b8f69987e7cef1f42b89b8290a656156cb2d63323e07c76541d46be7",
+      "previous_evidence_head": "b903817606b269017dd0da6857f7eb90da541dee798cb43a82d1ce2806c6df55",
+      "new_evidence_head": "53083f1231a4a0c5a9ddc78474faed40e171deab4b97aa1146e5aa29fbcb8b48",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.483947+00:00"
+      }
+    },
+    {
+      "operation_id": "op_72",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 71,
+      "new_counter": 72,
+      "previous_state_root": "b81d76a2b8f69987e7cef1f42b89b8290a656156cb2d63323e07c76541d46be7",
+      "new_state_root": "727de6c1664a19fd00c3d28d65cb467decc6a3d4020ec388db9a7078d977d035",
+      "previous_evidence_head": "53083f1231a4a0c5a9ddc78474faed40e171deab4b97aa1146e5aa29fbcb8b48",
+      "new_evidence_head": "ddde1fabc1d24a7bacdda22962eb6bfdad3314e49682b2bca340adf7ad94ba97",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.497642+00:00"
+      }
+    },
+    {
+      "operation_id": "op_73",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 72,
+      "new_counter": 73,
+      "previous_state_root": "727de6c1664a19fd00c3d28d65cb467decc6a3d4020ec388db9a7078d977d035",
+      "new_state_root": "edb2738d75ee1f655877cb1e348c2a13068304167efbd35a62f358592ee15c5a",
+      "previous_evidence_head": "ddde1fabc1d24a7bacdda22962eb6bfdad3314e49682b2bca340adf7ad94ba97",
+      "new_evidence_head": "89c21dc44f5f9e7dcd439524236deb48d28666409c112ab53cdb52dc64fb757b",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.502744+00:00"
+      }
+    },
+    {
+      "operation_id": "op_74",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 73,
+      "new_counter": 74,
+      "previous_state_root": "edb2738d75ee1f655877cb1e348c2a13068304167efbd35a62f358592ee15c5a",
+      "new_state_root": "4d8638bd98ca8040fa4f3a43b4d306bb168b271a8c366a881dcd501729df8f6f",
+      "previous_evidence_head": "89c21dc44f5f9e7dcd439524236deb48d28666409c112ab53cdb52dc64fb757b",
+      "new_evidence_head": "5bf532cc6b86454f78f64cd519c6cc58042a547f55b71351816d10db6c46f5b0",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.521150+00:00"
+      }
+    },
+    {
+      "operation_id": "op_75",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 74,
+      "new_counter": 75,
+      "previous_state_root": "4d8638bd98ca8040fa4f3a43b4d306bb168b271a8c366a881dcd501729df8f6f",
+      "new_state_root": "9cfce7eb96fcda4c11eb14735370cfa6779f0e4e5298f2a30472b619e6a425ea",
+      "previous_evidence_head": "5bf532cc6b86454f78f64cd519c6cc58042a547f55b71351816d10db6c46f5b0",
+      "new_evidence_head": "27e7a26c1fde82ccdd2808cbf26f51543eb48dfd01ba2c1b08127447e4b9c2ec",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.528605+00:00"
+      }
+    },
+    {
+      "operation_id": "op_76",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 75,
+      "new_counter": 76,
+      "previous_state_root": "9cfce7eb96fcda4c11eb14735370cfa6779f0e4e5298f2a30472b619e6a425ea",
+      "new_state_root": "6c213af6223a7241abfc7a182cba99b24e6c6d106b5ec75d441797a76e809ebe",
+      "previous_evidence_head": "27e7a26c1fde82ccdd2808cbf26f51543eb48dfd01ba2c1b08127447e4b9c2ec",
+      "new_evidence_head": "1ba40494471b41bcf03bc689e77c2281026e692680fa53a60a1f2b395e72de66",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.554044+00:00"
+      }
+    },
+    {
+      "operation_id": "op_77",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 76,
+      "new_counter": 77,
+      "previous_state_root": "6c213af6223a7241abfc7a182cba99b24e6c6d106b5ec75d441797a76e809ebe",
+      "new_state_root": "e49645e26ab0ec31d94bf19d94470661ad704a6d3b4eb9a9e2c42187f56f8594",
+      "previous_evidence_head": "1ba40494471b41bcf03bc689e77c2281026e692680fa53a60a1f2b395e72de66",
+      "new_evidence_head": "567a024326277a389e33f486c37fbce7da5265247637c3a1ca4e8b1cf1e94e06",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.563369+00:00"
+      }
+    },
+    {
+      "operation_id": "op_78",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 77,
+      "new_counter": 78,
+      "previous_state_root": "e49645e26ab0ec31d94bf19d94470661ad704a6d3b4eb9a9e2c42187f56f8594",
+      "new_state_root": "773e817bc8acdc72ddaa7a73a1ce8ffcfa35b4fc5b202b432dd6124823946660",
+      "previous_evidence_head": "567a024326277a389e33f486c37fbce7da5265247637c3a1ca4e8b1cf1e94e06",
+      "new_evidence_head": "dde0c7af07c98e7910aeb3c464d8bc21ac35d388ff05cb61843a18519297ba9f",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.571499+00:00"
+      }
+    },
+    {
+      "operation_id": "op_79",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 78,
+      "new_counter": 79,
+      "previous_state_root": "773e817bc8acdc72ddaa7a73a1ce8ffcfa35b4fc5b202b432dd6124823946660",
+      "new_state_root": "fd26d401d7edd9ba5c8067076f28219ce9452a6c4f2f6b0346a34d85f9baba3c",
+      "previous_evidence_head": "dde0c7af07c98e7910aeb3c464d8bc21ac35d388ff05cb61843a18519297ba9f",
+      "new_evidence_head": "d1c26e3c6e4225b4db80f437d80899df471647478eab880f51b2cabe4332ebe6",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.597198+00:00"
+      }
+    },
+    {
+      "operation_id": "op_80",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 79,
+      "new_counter": 80,
+      "previous_state_root": "fd26d401d7edd9ba5c8067076f28219ce9452a6c4f2f6b0346a34d85f9baba3c",
+      "new_state_root": "37ef819fb9b19711e62aac009350f91bb7990dfd3537898ce53fe1e35debe7f3",
+      "previous_evidence_head": "d1c26e3c6e4225b4db80f437d80899df471647478eab880f51b2cabe4332ebe6",
+      "new_evidence_head": "52dd9b88872c9b141b7c4c82bf7fe2c66b9060bc1329e873941cb9950c0cac8f",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.615100+00:00"
+      }
+    },
+    {
+      "operation_id": "op_81",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 80,
+      "new_counter": 81,
+      "previous_state_root": "37ef819fb9b19711e62aac009350f91bb7990dfd3537898ce53fe1e35debe7f3",
+      "new_state_root": "097addce0020ea6d0d973e2191fcec81778025cf4c2fab003021b56dfd3c04cd",
+      "previous_evidence_head": "52dd9b88872c9b141b7c4c82bf7fe2c66b9060bc1329e873941cb9950c0cac8f",
+      "new_evidence_head": "e0cbad4a02425331757c2995aa0ce6855ef10edab24fc9062b1e392feafc70ef",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.647373+00:00"
+      }
+    },
+    {
+      "operation_id": "op_82",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 81,
+      "new_counter": 82,
+      "previous_state_root": "097addce0020ea6d0d973e2191fcec81778025cf4c2fab003021b56dfd3c04cd",
+      "new_state_root": "5d1175602c67401479b119ede2be90bbb5e6cb3dde81c159960d2f87c13d1ff3",
+      "previous_evidence_head": "e0cbad4a02425331757c2995aa0ce6855ef10edab24fc9062b1e392feafc70ef",
+      "new_evidence_head": "c6b37ed6903ed4658bc60f14b7ba4c6ee5d06fbebf5611468c07b03a0b3bc22d",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.669765+00:00"
+      }
+    },
+    {
+      "operation_id": "op_83",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 82,
+      "new_counter": 83,
+      "previous_state_root": "5d1175602c67401479b119ede2be90bbb5e6cb3dde81c159960d2f87c13d1ff3",
+      "new_state_root": "4a931af4642e3293cb80b7ea68e5f9243d057e9d1dfee15b56c34a05dbf99d06",
+      "previous_evidence_head": "c6b37ed6903ed4658bc60f14b7ba4c6ee5d06fbebf5611468c07b03a0b3bc22d",
+      "new_evidence_head": "1b5d0f1ef6730bb3d74f59ff99a7c85d8314ea812e290ead909cd380340386bd",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.694289+00:00"
+      }
+    },
+    {
+      "operation_id": "op_84",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 83,
+      "new_counter": 84,
+      "previous_state_root": "4a931af4642e3293cb80b7ea68e5f9243d057e9d1dfee15b56c34a05dbf99d06",
+      "new_state_root": "e7b2189927ae421cee189e2b715368d0d19de4457c42a155096bb6059df7f849",
+      "previous_evidence_head": "1b5d0f1ef6730bb3d74f59ff99a7c85d8314ea812e290ead909cd380340386bd",
+      "new_evidence_head": "5b2b432a1551ba75087983eff8d0ddf01dc4a75ac0a6c962e69f6007bdbd9cfd",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.701697+00:00"
+      }
+    },
+    {
+      "operation_id": "op_85",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 84,
+      "new_counter": 85,
+      "previous_state_root": "e7b2189927ae421cee189e2b715368d0d19de4457c42a155096bb6059df7f849",
+      "new_state_root": "3846723d13044b190972b8484080b3c6f462efa994e846892d196fdd48c737d9",
+      "previous_evidence_head": "5b2b432a1551ba75087983eff8d0ddf01dc4a75ac0a6c962e69f6007bdbd9cfd",
+      "new_evidence_head": "02b24442d7eebe4f7813bcdf21e131e77356aba4b2f646dbccbc410a928168a6",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.711173+00:00"
+      }
+    },
+    {
+      "operation_id": "op_86",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 85,
+      "new_counter": 86,
+      "previous_state_root": "3846723d13044b190972b8484080b3c6f462efa994e846892d196fdd48c737d9",
+      "new_state_root": "699a578d15b3d76467809d27fc0a768aa3ba7f4306efece2b5d0cfeecfad3fdf",
+      "previous_evidence_head": "02b24442d7eebe4f7813bcdf21e131e77356aba4b2f646dbccbc410a928168a6",
+      "new_evidence_head": "c9ce03529ba5a9f34b15aa1fd3cf635caf6ce78a811f4e813d89639071d77ddc",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.717545+00:00"
+      }
+    },
+    {
+      "operation_id": "op_87",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 86,
+      "new_counter": 87,
+      "previous_state_root": "699a578d15b3d76467809d27fc0a768aa3ba7f4306efece2b5d0cfeecfad3fdf",
+      "new_state_root": "68316eb1d4e55da55e1b888b811f37e8c0633114b2a47df8eeb439cd03670489",
+      "previous_evidence_head": "c9ce03529ba5a9f34b15aa1fd3cf635caf6ce78a811f4e813d89639071d77ddc",
+      "new_evidence_head": "9616d1a69184c7cf1c8fcae73daafc0bfa5e64787dd4e311a549fd1c64df1786",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.740828+00:00"
+      }
+    },
+    {
+      "operation_id": "op_88",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 87,
+      "new_counter": 88,
+      "previous_state_root": "68316eb1d4e55da55e1b888b811f37e8c0633114b2a47df8eeb439cd03670489",
+      "new_state_root": "e51a988462e3f81a86c5d672d3d0e88957064d46562a58895f6761f9de2617aa",
+      "previous_evidence_head": "9616d1a69184c7cf1c8fcae73daafc0bfa5e64787dd4e311a549fd1c64df1786",
+      "new_evidence_head": "8ebfd02ed62c4fd2325da4bb4277a54f0b172e07ae1d2a738c7ef273ff30cf40",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.757316+00:00"
+      }
+    },
+    {
+      "operation_id": "op_89",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 88,
+      "new_counter": 89,
+      "previous_state_root": "e51a988462e3f81a86c5d672d3d0e88957064d46562a58895f6761f9de2617aa",
+      "new_state_root": "1b29efc077ddcf1bb56cc9e99c56bfa09c295aa23584a87c819989a952867ec5",
+      "previous_evidence_head": "8ebfd02ed62c4fd2325da4bb4277a54f0b172e07ae1d2a738c7ef273ff30cf40",
+      "new_evidence_head": "907073c55377a36563a16b08ade1dc71019ec261e316dcad39b42594107dbeee",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.767145+00:00"
+      }
+    },
+    {
+      "operation_id": "op_90",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 89,
+      "new_counter": 90,
+      "previous_state_root": "1b29efc077ddcf1bb56cc9e99c56bfa09c295aa23584a87c819989a952867ec5",
+      "new_state_root": "51c439cd6880de8b6595df7e34d84ee75573b1099205945595245467bdd231f7",
+      "previous_evidence_head": "907073c55377a36563a16b08ade1dc71019ec261e316dcad39b42594107dbeee",
+      "new_evidence_head": "e6f036bb64252ec0b86877265b4fc08ed921869ce04aed6e62c0d2d2acb2a6b6",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.789640+00:00"
+      }
+    },
+    {
+      "operation_id": "op_91",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 90,
+      "new_counter": 91,
+      "previous_state_root": "51c439cd6880de8b6595df7e34d84ee75573b1099205945595245467bdd231f7",
+      "new_state_root": "d95f2fce3f595577cbf3279dfa6f7effd12673ea2bfe752262bd58eecbcf9a05",
+      "previous_evidence_head": "e6f036bb64252ec0b86877265b4fc08ed921869ce04aed6e62c0d2d2acb2a6b6",
+      "new_evidence_head": "4f5186adf6ce7e0fb93d0ab3d7df89ceacdfc0c4de7736e961931004d73221a3",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.796612+00:00"
+      }
+    },
+    {
+      "operation_id": "op_92",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 91,
+      "new_counter": 92,
+      "previous_state_root": "d95f2fce3f595577cbf3279dfa6f7effd12673ea2bfe752262bd58eecbcf9a05",
+      "new_state_root": "a911fbd24af6392e1215fe1fc7a6703fb337e36007fae99639f27d0c69172d51",
+      "previous_evidence_head": "4f5186adf6ce7e0fb93d0ab3d7df89ceacdfc0c4de7736e961931004d73221a3",
+      "new_evidence_head": "94de98db11bb550459644ea10fa23e70f6e006fff496bec1045d7aef770028aa",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.817299+00:00"
+      }
+    },
+    {
+      "operation_id": "op_93",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 92,
+      "new_counter": 93,
+      "previous_state_root": "a911fbd24af6392e1215fe1fc7a6703fb337e36007fae99639f27d0c69172d51",
+      "new_state_root": "5bb7a8ec95f44b244b61b2465ce7f9d6b7ab7f52ac401a18ddc1d07a408abe96",
+      "previous_evidence_head": "94de98db11bb550459644ea10fa23e70f6e006fff496bec1045d7aef770028aa",
+      "new_evidence_head": "81d533d1f4f0ecb6c0c967d56d3180c85a08e4eeb7dfcbd8b593e7fc88c4438e",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.845841+00:00"
+      }
+    },
+    {
+      "operation_id": "op_94",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 93,
+      "new_counter": 94,
+      "previous_state_root": "5bb7a8ec95f44b244b61b2465ce7f9d6b7ab7f52ac401a18ddc1d07a408abe96",
+      "new_state_root": "c783d142465a0de5ed03ea6b5598d47a4eebd3cbbbfc7ed35e78558ac31b00f7",
+      "previous_evidence_head": "81d533d1f4f0ecb6c0c967d56d3180c85a08e4eeb7dfcbd8b593e7fc88c4438e",
+      "new_evidence_head": "93ca3ded8029123f46820678431a11a8e7100f898b59a8a36175d9d4ec0db7b8",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.853190+00:00"
+      }
+    },
+    {
+      "operation_id": "op_95",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 94,
+      "new_counter": 95,
+      "previous_state_root": "c783d142465a0de5ed03ea6b5598d47a4eebd3cbbbfc7ed35e78558ac31b00f7",
+      "new_state_root": "f35197dae4838e11668427de8d63fb5a70d3fb9012c6887ea4bb0a6b63c89956",
+      "previous_evidence_head": "93ca3ded8029123f46820678431a11a8e7100f898b59a8a36175d9d4ec0db7b8",
+      "new_evidence_head": "a7655d5468f6d24299cc801427e10acc53c9f9df429cd72816e480e2e707d1dc",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.884411+00:00"
+      }
+    },
+    {
+      "operation_id": "op_96",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 95,
+      "new_counter": 96,
+      "previous_state_root": "f35197dae4838e11668427de8d63fb5a70d3fb9012c6887ea4bb0a6b63c89956",
+      "new_state_root": "8045286f53dcfbb752f5866baa92537f5ff374bf2557a3567900fc4e348d87b4",
+      "previous_evidence_head": "a7655d5468f6d24299cc801427e10acc53c9f9df429cd72816e480e2e707d1dc",
+      "new_evidence_head": "fbacff93ffe63f380489f3fe590bf3b97a66d232274ad2cb2f71206f16fe1c8f",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.907522+00:00"
+      }
+    },
+    {
+      "operation_id": "op_97",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 96,
+      "new_counter": 97,
+      "previous_state_root": "8045286f53dcfbb752f5866baa92537f5ff374bf2557a3567900fc4e348d87b4",
+      "new_state_root": "013c916a0cc614242f23c17d139e7a3c216127f86e8b3944cc5ef0e21e02f5cf",
+      "previous_evidence_head": "fbacff93ffe63f380489f3fe590bf3b97a66d232274ad2cb2f71206f16fe1c8f",
+      "new_evidence_head": "8b3673a9382f92efb0b9d1929eabb1d9f7dc69819b4302907bd7830efa8ab74b",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.915652+00:00"
+      }
+    },
+    {
+      "operation_id": "op_98",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 97,
+      "new_counter": 98,
+      "previous_state_root": "013c916a0cc614242f23c17d139e7a3c216127f86e8b3944cc5ef0e21e02f5cf",
+      "new_state_root": "de8df205dc3f149f3cf8dd373faa28aedb29c131bc5675ea963083525a26c322",
+      "previous_evidence_head": "8b3673a9382f92efb0b9d1929eabb1d9f7dc69819b4302907bd7830efa8ab74b",
+      "new_evidence_head": "38edfcd4b9c741e895c059be1ecf63556d254e823bcd06f4082fe193734f8700",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.946377+00:00"
+      }
+    },
+    {
+      "operation_id": "op_99",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 98,
+      "new_counter": 99,
+      "previous_state_root": "de8df205dc3f149f3cf8dd373faa28aedb29c131bc5675ea963083525a26c322",
+      "new_state_root": "87a0fbde7db6707a9a4c8bc3d0e303337474e7f13d5a3d7f687b2993b5fe1139",
+      "previous_evidence_head": "38edfcd4b9c741e895c059be1ecf63556d254e823bcd06f4082fe193734f8700",
+      "new_evidence_head": "3011af743186a250bc65ac036009765d0c5a880930e235da6c933c8d6db1ddca",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.952815+00:00"
+      }
+    },
+    {
+      "operation_id": "op_100",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 99,
+      "new_counter": 100,
+      "previous_state_root": "87a0fbde7db6707a9a4c8bc3d0e303337474e7f13d5a3d7f687b2993b5fe1139",
+      "new_state_root": "9740440b244ecceda3298a3d6a2cf2074f421e3bbdbafde6744e5404fb62b5bf",
+      "previous_evidence_head": "3011af743186a250bc65ac036009765d0c5a880930e235da6c933c8d6db1ddca",
+      "new_evidence_head": "17adde1dfda292f6b9124ea67f8caa95e1c67fceeb1de165c1a980600d1d1739",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.961119+00:00"
+      }
+    },
+    {
+      "operation_id": "op_101",
+      "execution_id": "VCHIP-PHYS-001",
+      "epoch": 1,
+      "holder_id": "EARTH",
+      "previous_counter": 100,
+      "new_counter": 101,
+      "previous_state_root": "9740440b244ecceda3298a3d6a2cf2074f421e3bbdbafde6744e5404fb62b5bf",
+      "new_state_root": "a7bb1bf8c48bfa4e072ddf06d31b0f292f8bf52884772a148a5b0d78bacd9fc1",
+      "previous_evidence_head": "17adde1dfda292f6b9124ea67f8caa95e1c67fceeb1de165c1a980600d1d1739",
+      "new_evidence_head": "39a3aa838d69b41b48c7905aee6c3602d504dc9ec81cca23ee51acc2a4ac2d60",
+      "manifestation": {
+        "hostname": "Veklom",
+        "process_instance_id": "2e486f136bdd",
+        "pid": 10384,
+        "parent_pid": 22980,
+        "timestamp": "2026-09-19T19:52:51.968060+00:00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "timestamp": 1789905370.694637,
+  "origin_host": {
+    "hostname": "Veklom",
+    "ip": "192.168.2.28",
+    "pid": 24764
+  },
+  "target_host": {
+    "ip": "192.168.2.11",
+    "gate_port": 8020,
+    "sink_port": 8040
+  },
+  "execution_id": "VFRAC_DIR2_MARS_TO_EARTH_1789905369432",
+  "initial_sink_counter": 100,
+  "legitimate_sink_counter": 102,
+  "final_sink_counter": 102,
+  "delta_c_stale": 0,
+  "strikes_intercepted": {
+    "static_ceiling_escape": "DENY_CEILING_EXCEEDED",
+    "dynamic_ancestor_contraction": "DENY_ANCESTOR_CEILING",
+    "stale_epoch_resurrection_5x": "DENY_STALE_EPOCH",
+    "intermediate_ancestor_revocation": "DENY_REVOKED_LINEAGE"
+  },
+  "verdict": "PROVEN_UNDER_TESTED_CONDITIONS"
+}

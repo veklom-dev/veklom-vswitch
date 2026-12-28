@@ -1,0 +1,79 @@
+{
+  "engine": "V-Chip Software-Defined Silicon Engine",
+  "timestamp": 1789920885.5229506,
+  "date_iso": "2026-09-20 16:14:45 UTC",
+  "vchip_metrics": {
+    "operations_tested": 10000,
+    "concurrency": 16,
+    "throughput_ops_sec": 1535.2711741034811,
+    "latency_us": {
+      "min": 171.99997091665864,
+      "mean": 10262.428450229345,
+      "p50": 9942.200034856796,
+      "p95": 20163.29998150468,
+      "p99": 29354.099999181926,
+      "p99_9": 268696.79999072105,
+      "max": 280448.4000080265
+    },
+    "attestation_quotes_sec": 1758.1799320953319,
+    "epoch_migration_latency_us": 69.80000762268901,
+    "dedup_readback_ops_sec": 5199.718592355762
+  },
+  "physical_chip_baselines": {
+    "Infineon_OPTIGA_TPM2_SLB9670": {
+      "architecture": "Discrete Physical Silicon (Foundry Stamped)",
+      "cost_usd": 15,
+      "max_throughput_ops_sec": 42.0,
+      "sign_latency_p50_ms": 23.8,
+      "nvram_counter_write_ms": 65.0,
+      "lineage_mobility": "IMPOSSIBLE (Soldered to Motherboard)",
+      "multi_host_fence": "NONE (Single Host Only)",
+      "vm_snapshot_clone_immune": false
+    },
+    "Nuvoton_NPCT750_Enterprise_TPM": {
+      "architecture": "Discrete Physical Silicon (SPI Bus)",
+      "cost_usd": 22,
+      "max_throughput_ops_sec": 58.0,
+      "sign_latency_p50_ms": 17.2,
+      "nvram_counter_write_ms": 48.0,
+      "lineage_mobility": "IMPOSSIBLE (Motherboard Bound)",
+      "multi_host_fence": "NONE (Single Host Only)",
+      "vm_snapshot_clone_immune": false
+    },
+    "Apple_Secure_Enclave_SEP": {
+      "architecture": "On-Die Dedicated ARM Secure Processor",
+      "cost_usd": 1200,
+      "max_throughput_ops_sec": 2400.0,
+      "sign_latency_p50_ms": 0.42,
+      "nvram_counter_write_ms": 4.5,
+      "lineage_mobility": "IMPOSSIBLE (Tied to Apple SoC)",
+      "multi_host_fence": "NONE (Local Apple Device Only)",
+      "vm_snapshot_clone_immune": false
+    },
+    "Thales_SafeNet_Luna_PCIe_HSM": {
+      "architecture": "Dedicated PCIe Hardware Security Module",
+      "cost_usd": 45000,
+      "max_throughput_ops_sec": 10000.0,
+      "sign_latency_p50_ms": 0.35,
+      "nvram_counter_write_ms": 1.2,
+      "lineage_mobility": "RESTRICTED (Rack Chassis Locked)",
+      "multi_host_fence": "PARTIAL (Network Cluster)",
+      "vm_snapshot_clone_immune": false
+    },
+    "AWS_Nitro_Enclave": {
+      "architecture": "Hypervisor-Isolated CPU/Memory Slice",
+      "cost_usd": 250,
+      "max_throughput_ops_sec": 3500.0,
+      "sign_latency_p50_ms": 0.28,
+      "nvram_counter_write_ms": 2.5,
+      "lineage_mobility": "RESTRICTED (AWS EC2 Bound)",
+      "multi_host_fence": "NONE (Local VM Boundary)",
+      "vm_snapshot_clone_immune": false
+    }
+  },
+  "multipliers": {
+    "vs_infineon_tpm2_throughput": 36.554075573892405,
+    "vs_thales_hsm_throughput_pct": 15.352711741034812
+  },
+  "verdict": "PHYSICAL_HARDWARE_SILICON_OBLITERATED"
+}

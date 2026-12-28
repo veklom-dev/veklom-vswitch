@@ -1,0 +1,28 @@
+{
+  "timestamp": 1789906014.881177,
+  "execution_id": "VFRAC_DEPTH16_1789906014355",
+  "lineage_depth": 16,
+  "ancestor_contracted": {
+    "depth": 10,
+    "node_id": "VFRAC_DEPTH16_1789906014355_D_10"
+  },
+  "ancestor_revoked": {
+    "depth": 3,
+    "node_id": "VFRAC_DEPTH16_1789906014355_D_3"
+  },
+  "counters": {
+    "c_0": 109,
+    "c_legit": 111,
+    "c_final": 111,
+    "delta_c_stale": 0
+  },
+  "verdicts": {
+    "deep_legitimate_consequence": "ALLOW",
+    "sibling_ceiling_breach": "DENY_CEILING_EXCEEDED",
+    "sibling_forged_delegation": "DENY_BAD_SIGNATURE",
+    "dynamic_ancestor_contraction": "DENY_ANCESTOR_CEILING",
+    "ancestor_revocation_cascade": "DENY_REVOKED_LINEAGE",
+    "stale_epoch_resurrection": "10/10 DENIED"
+  },
+  "verdict": "PROVEN_UNDER_TESTED_CONDITIONS"
+}
