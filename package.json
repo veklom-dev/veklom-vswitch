@@ -16,7 +16,7 @@
     "start": "node ./node_modules/tsx/dist/cli.mjs server.ts",
     "start:local": "PORT=4400 VEKLOM_LOCAL_MODE=true node ./node_modules/tsx/dist/cli.mjs server.ts",
     "cli": "node ./node_modules/tsx/dist/cli.mjs bin/veklom.ts",
-    "test": "node ./node_modules/tsx/dist/cli.mjs --test src/utils/ws.test.ts src/core/uacp.test.ts src/core/cli-engine.test.ts src/core/pqc.test.ts src/core/vchip/vchip.test.ts src/core/gpc-compiler.test.ts src/core/abide-cappo.test.ts src/core/phase2.test.ts src/core/phase3.test.ts src/core/cartridge-spine.test.ts src/core/rcpt1328-ridge.test.ts src/core/jit-pipeline.test.ts src/core/governed-compute-rsi.test.ts src/core/seqlock-sab.test.ts tests/ambientIntervention.test.mjs",
+    "test": "node ./node_modules/tsx/dist/cli.mjs --test src/utils/ws.test.ts src/core/uacp.test.ts src/core/cli-engine.test.ts src/core/pqc.test.ts src/core/vchip/vchip.test.ts src/core/gpc-compiler.test.ts src/core/abide-cappo.test.ts src/core/phase2.test.ts src/core/phase3.test.ts src/core/cartridge-spine.test.ts src/core/native-state-governance.test.ts src/core/rcpt1328-ridge.test.ts src/core/jit-pipeline.test.ts src/core/governed-compute-rsi.test.ts src/core/seqlock-sab.test.ts tests/ambientIntervention.test.mjs",
     "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
     "lint": "node ./node_modules/typescript/bin/tsc --noEmit"
   },

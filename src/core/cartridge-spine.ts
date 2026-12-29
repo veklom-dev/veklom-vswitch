@@ -315,3 +315,18 @@ export function scanLabCartridges(
   }
   return results.sort((a, b) => a.cartridgeId.localeCompare(b.cartridgeId));
 }
+
+export {
+  NATIVE_STATE_SCHEMA,
+  ADVERSARIAL_BITS,
+  NativeStateReceiptChain,
+  computeNativeStateDigest,
+  evaluateNativeStateGovernance,
+} from "./native-state-governance";
+export type {
+  NativeStateDecision,
+  NativeStateSnapshot,
+  NativeStateActionRequest,
+  NativeStateReceipt,
+  NativeStateGovernanceVerdict,
+} from "./native-state-governance";
