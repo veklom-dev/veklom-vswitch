@@ -36,7 +36,7 @@
 
 **Corporate identity verification:**
 - Legal name: Veklom Inc.
-- Incorporation number: `CBCA #1846466-9` (CRA BN: `731336178 RC0001`)
+- Incorporation number: `CBCA #1846466-9` (Ontario, Canada)
 - Corporate record reference: Corporations Canada Federal Search (`#18464669`)
 - Verification date: 2026-12-28
 
