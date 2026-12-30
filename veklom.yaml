@@ -1,0 +1,19 @@
+schema: "vgs-004/1.0"
+product:
+  id: "VKLM-VSWITCH"
+  name: "VEKLOM VSwitch"
+  slug: "veklom-vswitch"
+  repository: "https://github.com/veklom-dev/veklom-vswitch"
+  local_alias: "terminalclicurrent"
+  category: "Sovereign Agent Switchboard"
+  development_status: "ACTIVE_DEV"
+  corporate_entity: "Veklom Inc."
+  jurisdiction: "Canada (CBCA #18464669)"
+runtime:
+  listen_port: 4400
+  health_endpoint: "/health"
+  detail_health_endpoint: "/api/health"
+  public_url: "https://terminal.veklom.com"
+notes:
+  - "Added /health JSON liveness route to eliminate SPA index.html fallback."
+  - "Canonical GitHub remote is veklom-dev/veklom-vswitch (legacy veklom-terminal returns 404)."

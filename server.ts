@@ -410,6 +410,21 @@ const LOCKERPHYCER = () => process.env.LOCKERPHYCER_URL;
 
 // ─── UACP v4 + v5 Core API Routes ─────────────────────────────────
 
+app.get("/health", (_req, res) => {
+  res.json({
+    ok: true,
+    status: "operational",
+    name: "veklom-vswitch",
+    version: "5.0.0",
+    kernel: "ArbiterOS",
+    agents: THIRTY_AGENTS.length,
+    mcpConnected: mcpStatus.connected,
+    uptimeSeconds: Math.floor((Date.now() - SERVER_START_MS) / 1000),
+    totalExecuted: totalExecutedCount,
+    detailEndpoint: "/api/health",
+  });
+});
+
 app.get("/api/health", (_req, res) => {
   res.json({
     status: "operational",
